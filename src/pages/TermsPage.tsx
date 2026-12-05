@@ -9,16 +9,20 @@ import {
   FileText,
   BriefcaseBusiness,
   CreditCard,
-  Code2,
+  Lightbulb,
   Users,
   RefreshCw,
   LockKeyhole,
   AlertTriangle,
   Scale,
+  Layers3,
+  Package,
+  Ruler,
 } from "lucide-react";
 
 const TermsOfService: React.FC = () => {
-  const lastUpdated = "October 20, 2026";
+  const lastUpdated = "December 5, 2026";
+  const contactEmail = "mohammedharis2805@gmail.com";
 
   return (
     <main className="relative min-h-screen overflow-x-clip bg-[#F8F9FA] font-sans text-[#101211] antialiased selection:bg-[#50DC7D]/30">
@@ -49,20 +53,20 @@ const TermsOfService: React.FC = () => {
                   <span className="relative inline-flex h-2 w-2 rounded-full bg-[#50DC7D]" />
                 </span>
                 <span className="font-mono text-[10px] font-medium uppercase tracking-[0.16em] text-[#555B57]">
-                  Legal / Service Terms
+                  Legal / Studio Terms
                 </span>
               </div>
 
               <h1 className="max-w-5xl text-[clamp(3rem,7vw,6.8rem)] font-bold leading-[0.94] tracking-[-0.075em]">
                 Terms of
                 <br />
-                <span className="text-[#A4AAA6]">Service.</span>
+                <span className="text-[#A4AAA6]">Engagement.</span>
               </h1>
 
               <p className="mt-7 max-w-2xl text-sm leading-7 text-[#686E69] sm:text-base sm:leading-8">
-                These terms explain the conditions that apply when you visit
-                #2Code’s website, contact us, or engage us for digital technology
-                services.
+                A clear understanding of how we work together — from the first
+                conversation and project scope to design development, approvals,
+                payments and final handover.
               </p>
 
               <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-2">
@@ -82,16 +86,16 @@ const TermsOfService: React.FC = () => {
                   <ShieldCheck className="h-6 w-6 text-[#303A33]" />
                 </div>
                 <p className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#858B86]">
-                  Our commitment
+                  Our approach
                 </p>
                 <p className="mt-3 text-lg font-semibold leading-7 tracking-[-0.035em] text-[#101211]">
-                  Clear expectations.
+                  Thoughtful work.
                   <br />
-                  Better partnerships.
+                  Clear partnerships.
                 </p>
                 <p className="mt-3 text-sm leading-7 text-[#737A74]">
-                  Transparent conditions for deliverables, milestones,
-                  approvals, payments, and ongoing support.
+                  Every engagement should have a shared understanding of its
+                  purpose, scope, responsibilities and expectations.
                 </p>
                 <div className="mt-7 h-1 w-14 rounded-full bg-[#50DC7D]" />
               </div>
@@ -100,10 +104,10 @@ const TermsOfService: React.FC = () => {
 
           <div className="mt-12 flex flex-col gap-3 border-t border-[#101211]/10 pt-5 sm:mt-16 sm:flex-row sm:items-center sm:justify-between">
             <span className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#858B86]">
-              Hash2Code Team
+              Haris Design Studio
             </span>
             <span className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#858B86]">
-              Terms / Conditions / Services
+              Terms / Projects / Collaboration
             </span>
           </div>
         </div>
@@ -114,13 +118,13 @@ const TermsOfService: React.FC = () => {
         <div className="mx-auto grid w-full max-w-[1480px] grid-cols-1 gap-3 px-5 py-5 sm:grid-cols-2 sm:px-8 sm:py-7 lg:px-12 2xl:px-16">
           <OverviewItem
             icon={<BriefcaseBusiness className="h-5 w-5" />}
-            title="Project-specific scope"
-            description="The approved quotation, proposal, statement of work, or written agreement defines the exact deliverables, fees, milestones, and timeline."
+            title="Project-specific agreements"
+            description="The approved proposal, quotation or written agreement defines the scope, deliverables, fees, milestones and expected timeline."
           />
           <OverviewItem
-            icon={<ShieldCheck className="h-5 w-5" />}
-            title="Clear responsibilities"
-            description="We set clear expectations for both parties, including client approvals, payments, supplied materials, and ongoing support."
+            icon={<Users className="h-5 w-5" />}
+            title="A collaborative process"
+            description="Good outcomes depend on clear communication, timely feedback, shared decisions and realistic expectations from both parties."
           />
         </div>
       </section>
@@ -137,15 +141,14 @@ const TermsOfService: React.FC = () => {
                 </p>
 
                 <h2 className="max-w-lg text-3xl font-bold leading-[1.08] tracking-[-0.06em] sm:text-4xl">
-                  Our agreement.
-                  <span className="text-[#A4AAA6]">
-                    {" "}Transparent & fair.
-                  </span>
+                  A shared
+                  <span className="text-[#A4AAA6]"> understanding.</span>
                 </h2>
 
                 <p className="mt-5 text-sm leading-7 text-[#737A74]">
-                  This page outlines the standard legal and service conditions
-                  governing professional engagements with #2Code.
+                  These terms provide the general framework for working with
+                  Haris Design Studio. Individual projects may have additional requirements
+                  and conditions agreed in writing.
                 </p>
 
                 <div className="mt-7 flex items-center justify-between border-t border-[#101211]/10 pt-5">
@@ -159,13 +162,13 @@ const TermsOfService: React.FC = () => {
 
                 <div className="mt-7 rounded-2xl border border-[#50DC7D]/30 bg-[#F6FBF7] p-4">
                   <p className="font-mono text-[9px] uppercase tracking-[0.14em] text-[#858B86]">
-                    Need help?
+                    Questions about a project?
                   </p>
                   <a
-                    href="mailto:hash2codeteam@gmail.com"
+                    href={`mailto:${contactEmail}`}
                     className="mt-2 inline-flex items-center gap-2 break-all text-sm font-semibold text-[#101211] transition-colors hover:text-[#26964B]"
                   >
-                    hash2codeteam@gmail.com
+                    {contactEmail}
                     <ArrowUpRight className="h-3.5 w-3.5 shrink-0" />
                   </a>
                 </div>
@@ -180,237 +183,437 @@ const TermsOfService: React.FC = () => {
                 title="Acceptance and scope of these terms"
               >
                 <p>
-                  These Terms of Service (“Terms”) apply to the website, enquiries,
-                  proposals, and digital services offered by <strong>#2Code</strong>
-                  (“#2Code”, “we”, “us”, or “our”), a digital technology studio
-                  providing website development, application development, software
-                  solutions, product development, design, and related services.
+                  These Terms of Service (“Terms”) apply to the website,
+                  enquiries, proposals and professional engagements offered by
+                  <strong> Haris Design Studio</strong> (“Haris Design Studio”, “we”, “us” or “our”), an
+                  independent product design studio based in India.
                 </p>
                 <p>
-                  By using our website, contacting us about a service, approving a
-                  quotation, making a payment, or authorising work to begin, you
-                  acknowledge these Terms to the extent applicable to that interaction.
+                  Our work may involve product concept development, industrial
+                  design, product and brand identity, 3D visualisation, packaging
+                  design, design documentation and related creative or
+                  development planning services.
                 </p>
                 <p>
-                  A signed contract, approved quotation, proposal, invoice, or other
-                  written project agreement may contain additional terms. If there is
-                  a conflict, the specific written project agreement will take
-                  precedence for that project.
+                  By using our website, contacting us, requesting a proposal,
+                  approving a quotation, making a payment or authorising work
+                  to begin, you acknowledge these Terms to the extent applicable
+                  to that interaction.
+                </p>
+                <p>
+                  A signed contract, approved quotation, proposal, invoice or
+                  other written project agreement may contain additional
+                  conditions. Where a specific project agreement conflicts with
+                  these general Terms, the project-specific agreement will
+                  take precedence for that project, to the extent permitted by
+                  applicable law.
                 </p>
               </TermsSection>
 
               <TermsSection
                 number="02"
-                icon={<Code2 className="h-5 w-5" />}
-                title="Services and project scope"
+                icon={<Lightbulb className="h-5 w-5" />}
+                title="Our services and project scope"
               >
                 <p>
-                  The services we provide depend on the project agreed with you and
-                  may include website design and development, mobile or web
-                  applications, software and product development, UI/UX design,
-                  integrations, deployment, maintenance, and related technical work.
+                  We work on design-led projects that explore ideas, solve
+                  product and presentation challenges, and develop concepts
+                  into more considered design outcomes.
+                </p>
+                <p>Depending on the agreed engagement, our services may include:</p>
+                <BulletList
+                  items={[
+                    "Product research, concept exploration and ideation.",
+                    "Industrial design, form development and design refinement.",
+                    "Product identity, visual language and brand-related design.",
+                    "3D modelling, visualisation, rendering and presentation materials.",
+                    "Packaging concepts, layout development and visual presentation.",
+                    "Product development planning, design specifications and supporting documentation.",
+                    "Coordination with specialist partners where a project requires additional expertise.",
+                  ]}
+                />
+                <p>
+                  The exact scope, deliverables, formats, number of concepts,
+                  revisions, milestones, exclusions and fees will be defined
+                  in the relevant proposal or written agreement.
                 </p>
                 <p>
-                  Deliverables, included features, supported platforms, integrations,
-                  revisions, milestones, delivery dates, and exclusions should be
-                  described in the applicable quotation or written agreement. Any
-                  feature, service, integration, page, revision, or task not included
-                  in the agreed scope may require a separate estimate and written
-                  approval before work begins.
+                  Unless specifically agreed, a design engagement does not
+                  automatically include engineering validation, working
+                  prototypes, tooling, manufacturing, certification, regulatory
+                  approvals, sourcing or mass production.
+                </p>
+                <p>
+                  Any additional service or deliverable outside the agreed
+                  scope may require a separate estimate and written approval.
                 </p>
               </TermsSection>
 
               <TermsSection
                 number="03"
-                icon={<CreditCard className="h-5 w-5" />}
-                title="Quotes, pricing, and payments"
+                icon={<FileText className="h-5 w-5" />}
+                title="Enquiries, proposals and quotations"
               >
                 <p>
-                  Prices, taxes, payment milestones, deposits, and due dates will be
-                  stated in the relevant quotation, invoice, or written agreement.
-                  Unless otherwise agreed in writing, a quotation is an estimate of
-                  the described scope.
+                  Initial discussions and enquiries help us understand the
+                  project, its objectives and its requirements. An enquiry or
+                  preliminary discussion does not by itself create an obligation
+                  for either party to proceed with a project.
+                </p>
+                <p>
+                  Where appropriate, we may prepare a proposal or quotation
+                  describing the proposed approach, scope, deliverables,
+                  estimated schedule and commercial terms.
                 </p>
                 <BulletList
                   items={[
-                    "Work may begin after the required advance payment and written approval have been received.",
-                    "Invoices are payable using the payment details stated on the official invoice. If payment details appear inconsistent, contact us to verify them first.",
-                    "The client is responsible for applicable taxes, bank charges, gateway fees, subscriptions, licences, hosting, domains, and other third-party costs unless expressly included.",
-                    "Where a payment schedule is agreed, later milestones become payable accordingly. We may pause work or withhold delivery when an invoice is overdue.",
-                    "Additional work, change requests, new features, or material revisions outside the agreed scope may be charged separately.",
+                    "A quotation is based on the information and requirements available when it is prepared.",
+                    "Any validity period or expiry date stated in a quotation will apply.",
+                    "A project is considered approved when the required written acceptance and other agreed commencement conditions are fulfilled.",
+                    "Changes to the brief or requirements after approval may affect the quotation, timeline or deliverables.",
+                    "We may decline an enquiry where the requirements, timeline or working conditions are not suitable.",
                   ]}
                 />
                 <p>
-                  Payments are not automatically refundable once work has been
-                  performed or costs have been committed, subject to applicable law
-                  and the specific project agreement.
+                  We will aim to clarify significant assumptions and exclusions
+                  before work begins.
                 </p>
               </TermsSection>
 
               <TermsSection
                 number="04"
-                icon={<Users className="h-5 w-5" />}
-                title="Client responsibilities and approvals"
+                icon={<CreditCard className="h-5 w-5" />}
+                title="Pricing, advance payments and invoices"
               >
                 <p>
-                  You agree to provide accurate project information, timely feedback,
-                  required approvals, and the content or access reasonably necessary
-                  for the agreed work.
+                  Project fees, applicable taxes, payment milestones, advance
+                  amounts and due dates will be stated in the relevant quotation,
+                  invoice or written agreement.
                 </p>
                 <BulletList
                   items={[
-                    "You confirm that you own or have permission to use all materials, data, branding, images, fonts, and other assets you supply.",
-                    "You are responsible for reviewing deliverables, checking factual content, and confirming that the final material meets your requirements.",
-                    "Delays in providing content, approvals, access, or decisions may affect milestones and delivery dates.",
-                    "You must not ask us to create, publish, or integrate material that is unlawful, fraudulent, infringing, or misleading.",
+                    "Work may begin after the required advance payment and written project approval have been received.",
+                    "Payments should be made using the verified payment details provided through our official communication or invoice.",
+                    "The client is responsible for applicable taxes, bank charges and third-party expenses unless expressly included in the agreed price.",
+                    "Domain registrations, software licences, specialist services, materials, prototypes, manufacturing and other external costs are separate unless stated otherwise.",
+                    "Where milestone payments are agreed, each payment becomes due according to the stated schedule.",
+                    "We may pause work or withhold further deliverables where an agreed payment remains overdue.",
+                    "Additional work outside the approved scope may be quoted and invoiced separately.",
                   ]}
                 />
+                <p>
+                  Payments for completed work and costs already committed to
+                  the project are generally non-refundable, subject to
+                  applicable law and the specific project agreement.
+                </p>
+                <p>
+                  Any refund, cancellation adjustment or unused advance
+                  treatment will be considered according to the work completed,
+                  expenses committed and written terms agreed for that project.
+                </p>
               </TermsSection>
 
               <TermsSection
                 number="05"
-                title="Revisions, change requests, and delivery"
+                icon={<Users className="h-5 w-5" />}
+                title="Client responsibilities and collaboration"
               >
                 <p>
-                  Any included revision rounds or review windows will be stated in
-                  the project agreement. A revision generally means an adjustment to
-                  an agreed deliverable; a new feature or substantial redesign after
-                  approval is treated as additional scope.
+                  A successful design engagement requires active participation
+                  from both parties. You agree to provide the information,
+                  decisions, materials and feedback reasonably necessary for
+                  the agreed work.
                 </p>
+                <BulletList
+                  items={[
+                    "Provide an accurate project brief, objectives, constraints and relevant requirements.",
+                    "Supply reference materials, brand assets, technical information and other agreed inputs in a timely manner.",
+                    "Confirm that you own or have permission to use any materials, images, designs, data or intellectual property you provide.",
+                    "Review concepts, presentations and deliverables carefully and communicate consolidated feedback.",
+                    "Provide approvals and decisions within reasonable or agreed review periods.",
+                    "Avoid requesting work that is unlawful, deceptive, infringing or otherwise prohibited.",
+                  ]}
+                />
                 <p>
-                  Delivery dates are estimates unless explicitly guaranteed in
-                  writing. We make reasonable efforts to meet agreed milestones,
-                  subject to client delays or unforeseen technical factors.
+                  Delays in receiving information, materials, feedback or
+                  approvals may affect the project schedule. We will make
+                  reasonable efforts to communicate any resulting changes.
                 </p>
               </TermsSection>
 
               <TermsSection
                 number="06"
-                icon={<LockKeyhole className="h-5 w-5" />}
-                title="Intellectual property and project handover"
+                icon={<RefreshCw className="h-5 w-5" />}
+                title="Revisions, feedback and change requests"
               >
                 <p>
-                  Each party retains ownership of intellectual property it owned
-                  before a project. #2Code retains rights in its pre-existing tools,
-                  reusable components, and development methods, while the client
-                  retains rights to client-supplied materials.
+                  The number of concepts, revision rounds and review stages
+                  included in a project will be defined in the relevant
+                  proposal or agreement.
                 </p>
                 <p>
-                  Ownership or licensing of project-specific deliverables and source
-                  code will be governed by the quotation or written project agreement
-                  upon full payment of agreed fees.
+                  A revision generally means a refinement or adjustment to an
+                  agreed direction. A change in the original brief, a new
+                  direction after approval, additional concepts or a substantial
+                  redesign may be treated as additional work.
+                </p>
+                <BulletList
+                  items={[
+                    "Feedback should be clear and relevant to the agreed objectives.",
+                    "Major changes to the brief may require a revised scope and estimate.",
+                    "Additional revision rounds may involve additional fees.",
+                    "Approval of a design stage may be used as the basis for proceeding to the next stage.",
+                  ]}
+                />
+                <p>
+                  We will communicate significant scope or cost changes for
+                  approval before proceeding with the additional work.
                 </p>
               </TermsSection>
 
               <TermsSection
                 number="07"
-                icon={<RefreshCw className="h-5 w-5" />}
-                title="Maintenance, support, and bug fixes"
+                icon={<Layers3 className="h-5 w-5" />}
+                title="Design deliverables and project handover"
               >
                 <p>
-                  Maintenance, hosting management, updates, backups, and ongoing support
-                  are included only where specified in the project agreement or a
-                  separate support plan.
+                  Deliverables will be supplied in the formats and at the
+                  stages described in the project agreement. Depending on the
+                  engagement, these may include concept presentations, design
+                  files, 3D visuals, renders, packaging layouts, specifications
+                  or supporting documentation.
                 </p>
                 <p>
-                  A bug fix covers a reproducible defect causing the delivered work
-                  to fail to operate according to specifications, excluding issues
-                  caused by unauthorized modifications or third-party changes.
+                  Editable source files, working files, CAD files, 3D model
+                  files, production-ready artwork and other underlying materials
+                  are included only when expressly stated in the agreement.
+                </p>
+                <p>
+                  The client is responsible for reviewing the final deliverables
+                  and confirming that they meet the agreed requirements before
+                  using them for further development, production or publication.
+                </p>
+                <p>
+                  Handover may be subject to completion of agreed payments and
+                  other project obligations.
                 </p>
               </TermsSection>
 
               <TermsSection
                 number="08"
-                title="Third-party services and external platforms"
+                icon={<LockKeyhole className="h-5 w-5" />}
+                title="Intellectual property and ownership"
               >
                 <p>
-                  Projects may depend on third-party services like hosting providers,
-                  payment gateways, domain registrars, and APIs. These services
-                  remain subject to their own terms and availability. We do not
-                  control third-party outages, policy changes, or price adjustments.
+                  Each party retains ownership of intellectual property,
+                  materials and assets that it owned or developed independently
+                  before the project.
+                </p>
+                <p>
+                  The client retains ownership of materials supplied by the
+                  client. Haris Design Studio retains rights in its pre-existing methods,
+                  processes, reusable tools, templates, know-how and general
+                  design resources.
+                </p>
+                <p>
+                  Ownership or licensing of project-specific deliverables will
+                  be governed by the relevant written agreement. Where transfer
+                  of ownership is agreed, it will generally take effect after
+                  full payment of the agreed fees, subject to any stated
+                  exclusions or third-party rights.
+                </p>
+                <p>
+                  Third-party fonts, software, stock assets, plugins, materials
+                  or other licensed resources remain subject to their respective
+                  licence terms.
+                </p>
+                <p>
+                  Neither party may use the other party's trademarks, branding
+                  or proprietary materials outside the agreed purpose without
+                  appropriate permission.
                 </p>
               </TermsSection>
 
               <TermsSection
                 number="09"
-                icon={<ShieldCheck className="h-5 w-5" />}
-                title="Privacy, security, and data"
+                icon={<Package className="h-5 w-5" />}
+                title="Prototypes, manufacturing and technical evaluation"
               >
                 <p>
-                  Our handling of personal information is detailed in our Privacy
-                  Policy. While we take reasonable technical precautions, no system
-                  can be guaranteed completely secure, and clients remain responsible
-                  for maintaining their own backups and data records.
+                  Product concepts, 3D models, renders and design documentation
+                  are design outputs. They should not automatically be treated
+                  as proof that a product is technically validated, safe,
+                  manufacturable or ready for commercial production.
+                </p>
+                <p>
+                  Unless expressly included in a written agreement, Haris Design Studio does
+                  not guarantee engineering feasibility, structural performance,
+                  material suitability, regulatory compliance, safety
+                  certification, tooling readiness or manufacturing results.
+                </p>
+                <p>
+                  Before a product is prototyped, manufactured, marketed or
+                  distributed, the client should arrange appropriate technical
+                  evaluation, testing, engineering review and regulatory
+                  assessment through qualified specialists where required.
+                </p>
+                <p>
+                  If specialist partners are involved, their responsibilities,
+                  fees and deliverables should be clarified separately or
+                  documented within the project agreement.
                 </p>
               </TermsSection>
 
               <TermsSection
                 number="10"
-                icon={<AlertTriangle className="h-5 w-5" />}
-                title="Acceptable use and prohibited conduct"
+                icon={<ShieldCheck className="h-5 w-5" />}
+                title="Confidentiality and project information"
               >
                 <p>
-                  You agree to use our website and services only for lawful purposes.
-                  Attempts to disrupt infrastructure, bypass security controls,
-                  distribute malware, or engage in fraudulent activities are strictly
-                  prohibited and may result in immediate suspension.
+                  During a project, either party may share non-public
+                  information such as business plans, product concepts,
+                  technical references, commercial details or project materials.
+                </p>
+                <p>
+                  Both parties should use such information only for the
+                  purpose for which it was shared and take reasonable care
+                  when handling it.
+                </p>
+                <p>
+                  Information that is already public, independently developed,
+                  lawfully received from another source or required to be
+                  disclosed by law may not be treated as confidential to the
+                  same extent.
+                </p>
+                <p>
+                  If a project requires specific confidentiality obligations,
+                  non-disclosure arrangements or restrictions on portfolio
+                  display, those requirements should be agreed in writing
+                  before the relevant information is shared or work begins.
                 </p>
               </TermsSection>
 
               <TermsSection
                 number="11"
-                icon={<Scale className="h-5 w-5" />}
-                title="Disclaimers and limitation of liability"
+                icon={<AlertTriangle className="h-5 w-5" />}
+                title="Third-party services and external dependencies"
               >
                 <p>
-                  We perform services with reasonable care and skill but do not
-                  guarantee specific business outcomes, sales, or search rankings
-                  unless explicitly agreed in writing. Liability is limited to the
-                  maximum extent permitted by applicable law.
+                  Certain projects may involve external manufacturers,
+                  prototyping facilities, material suppliers, software,
+                  specialist consultants, hosting providers or other third-party
+                  services.
+                </p>
+                <p>
+                  These parties operate independently and may have their own
+                  terms, prices, timelines, licences and limitations. Unless
+                  otherwise agreed, Haris Design Studio does not control their operations
+                  or guarantee their availability, performance or decisions.
+                </p>
+                <p>
+                  Third-party costs and services will be communicated as part
+                  of the project scope where reasonably identifiable. Any
+                  external engagement requiring the client's approval should
+                  be confirmed before the commitment is made.
                 </p>
               </TermsSection>
 
               <TermsSection
                 number="12"
-                title="Suspension, cancellation, and termination"
+                icon={<Scale className="h-5 w-5" />}
+                title="Disclaimers and limitation of liability"
               >
                 <p>
-                  Either party may request to pause or end a project in accordance
-                  with the project agreement. On cancellation, the client remains
-                  responsible for fees corresponding to completed work and
-                  committed expenses.
+                  We aim to carry out agreed work with reasonable care,
+                  professional judgement and attention to the project brief.
+                  However, design work involves creative decisions and
+                  interpretation, and we do not guarantee a particular
+                  commercial result, market response, sales performance,
+                  investment outcome or production result.
+                </p>
+                <p>
+                  Unless expressly agreed in writing, we are not responsible
+                  for decisions made by manufacturers, suppliers, testing
+                  facilities or other independent parties.
+                </p>
+                <p>
+                  To the maximum extent permitted by applicable law, Haris Design Studio
+                  will not be liable for indirect, incidental or consequential
+                  losses arising from the use of project deliverables.
+                </p>
+                <p>
+                  Nothing in these Terms excludes or limits liability that
+                  cannot lawfully be excluded or limited under applicable law.
                 </p>
               </TermsSection>
 
               <TermsSection
                 number="13"
-                title="Changes to these Terms"
+                icon={<RefreshCw className="h-5 w-5" />}
+                title="Pausing, cancellation and termination"
               >
                 <p>
-                  We may update these Terms from time to time. Revised versions will
-                  be published on this page with a revised "Last updated" date.
+                  Either party may request to pause or end a project in
+                  accordance with the applicable project agreement.
+                </p>
+                <p>
+                  If a project is paused or cancelled, the parties should
+                  communicate in writing to clarify the work completed,
+                  outstanding payments, committed expenses, pending
+                  deliverables and any agreed handover arrangements.
+                </p>
+                <p>
+                  The client remains responsible for fees relating to work
+                  already performed and expenses or commitments reasonably
+                  incurred for the project, subject to the written agreement
+                  and applicable law.
+                </p>
+                <p>
+                  We may suspend work where required payments are overdue,
+                  essential information is not provided, or continued work
+                  would involve unlawful or inappropriate activity.
                 </p>
               </TermsSection>
 
               <TermsSection
                 number="14"
-                title="Governing law and dispute resolution"
+                icon={<Scale className="h-5 w-5" />}
+                title="Governing law and updates to these Terms"
               >
                 <p>
-                  These Terms are interpreted in accordance with the laws of India.
-                  In case of disputes, both parties agree to first attempt resolution
-                  through good-faith informal discussions.
+                  These Terms are intended to be interpreted in accordance
+                  with the laws of India, subject to applicable legal
+                  requirements.
+                </p>
+                <p>
+                  In the event of a disagreement, both parties should first
+                  attempt to resolve the matter through good-faith
+                  communication. Any formal dispute will be handled in
+                  accordance with applicable law and any valid project
+                  agreement.
+                </p>
+                <p>
+                  We may update these Terms from time to time to reflect
+                  changes in our services, working practices or legal
+                  requirements. The revised version will be published on
+                  this page with an updated date.
+                </p>
+                <p>
+                  The version applicable to a particular project may also
+                  depend on the written agreement accepted by the parties
+                  for that engagement.
                 </p>
               </TermsSection>
 
               <TermsSection
                 number="15"
                 icon={<Mail className="h-5 w-5" />}
-                title="Contact Us"
+                title="Contact Haris Design Studio"
               >
                 <p>
-                  If you have any questions or concerns regarding these Terms of
-                  Service, please contact us directly.
+                  If you have questions about these Terms, a proposal,
+                  project scope, payment arrangement or an ongoing engagement,
+                  you can contact us through the details below.
                 </p>
 
                 <div className="mt-5 flex items-start gap-4 rounded-2xl border border-[#101211]/10 bg-[#F8F9FA] p-4 sm:p-5">
@@ -419,16 +622,16 @@ const TermsOfService: React.FC = () => {
                   </div>
                   <div className="min-w-0">
                     <p className="mb-1 font-mono text-[9px] font-bold uppercase tracking-[0.14em] text-[#858B86]">
-                      Email
+                      General enquiries
                     </p>
                     <a
-                      href="mailto:hash2codeteam@gmail.com"
+                      href={`mailto:${contactEmail}`}
                       className="break-all text-sm font-semibold text-[#101211] transition-colors hover:text-[#26964B] sm:text-base"
                     >
-                      hash2codeteam@gmail.com
+                      {contactEmail}
                     </a>
                     <p className="mt-2 text-xs text-[#858B86]">
-                      #2Code — Digital Technology Studio
+                      Haris Design Studio — Independent Product Design Studio, India
                     </p>
                   </div>
                 </div>
@@ -447,10 +650,12 @@ const TermsOfService: React.FC = () => {
                   Important information
                 </p>
                 <p className="mt-2 max-w-4xl text-xs leading-6 text-[#858B86] sm:text-sm">
-                  These Terms of Service are provided for general informational
-                  purposes and should be reviewed and adapted to your specific
-                  business operations and applicable legal requirements. For
-                  information about data privacy, please review our{" "}
+                  These Terms provide a general framework for website use and
+                  professional engagements. They should be reviewed and adapted
+                  to your actual business operations and applicable legal
+                  requirements before publication. Project-specific proposals
+                  and written agreements may contain additional conditions.
+                  For information about personal data, please review our{" "}
                   <Link
                     to="/privacy-policy"
                     className="font-semibold text-[#287B42] underline decoration-[#50DC7D] underline-offset-4 transition-colors hover:text-[#101211]"
@@ -470,10 +675,10 @@ const TermsOfService: React.FC = () => {
         <div className="mx-auto flex w-full max-w-[1480px] flex-col gap-4 px-5 py-7 sm:flex-row sm:items-center sm:justify-between sm:px-8 lg:px-12 2xl:px-16">
           <div>
             <p className="text-xs font-medium text-[#555B57]">
-              © {new Date().getFullYear()} #2Code. All rights reserved.
+              © {new Date().getFullYear()} Haris Design Studio. All rights reserved.
             </p>
             <p className="mt-1 font-mono text-[9px] uppercase tracking-[0.13em] text-[#A0A6A1]">
-              Digital Technology Studio
+              Independent Product Design Studio
             </p>
           </div>
 
@@ -481,7 +686,7 @@ const TermsOfService: React.FC = () => {
             to="/"
             className="group inline-flex items-center gap-2 self-start rounded-full border border-[#101211]/10 px-4 py-2.5 text-xs font-semibold text-[#555B57] transition-all hover:border-[#50DC7D] hover:bg-[#50DC7D]/10 hover:text-[#101211] sm:self-auto"
           >
-            Return to #2Code
+            Return to Haris Design Studio
             <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </Link>
         </div>

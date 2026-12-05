@@ -19,8 +19,8 @@ const CONTACT_DETAILS = [
     eyebrow: "01 / Email",
     title: "Email our studio",
     description: "Project inquiries, partnerships and proposals.",
-    value: "hash2codeteam@gmail.com",
-    href: "mailto:hash2codeteam@gmail.com",
+    value: "mohammedharis2805@gmail.com",
+    href: "mailto:mohammedharis2805@gmail.com",
     action: "Send an email",
   },
   {
@@ -28,8 +28,8 @@ const CONTACT_DETAILS = [
     eyebrow: "02 / Phone",
     title: "Call our team",
     description: "Discuss your project directly with us.",
-    value: "+91 9036486726",
-    href: "tel:+919036486726",
+    value: "+91 9902804425",
+    href: "tel:+919902804425",
     action: "Call our team",
   },
   {
@@ -63,7 +63,7 @@ const Contact: React.FC = () => {
     setIsSubmitting(true);
 
     const whatsappMessage = [
-      "*New Project Inquiry — #2CODE*",
+      "*New Project Inquiry — Haris Design Studio*",
       "",
       `*Name:* ${formState.name.trim()}`,
       `*Email:* ${formState.email.trim()}`,
@@ -72,7 +72,7 @@ const Contact: React.FC = () => {
       formState.message.trim(),
     ].join("\n");
 
-    const whatsappUrl = `https://wa.me/919036486726?text=${encodeURIComponent(
+    const whatsappUrl = `https://wa.me/919902804425?text=${encodeURIComponent(
       whatsappMessage
     )}`;
 
@@ -84,7 +84,7 @@ const Contact: React.FC = () => {
   return (
     <main className="h2c-contact">
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Open+Sans:wght@400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap');
         .h2c-contact .contact-input {
   width: 100%;
   min-width: 0;
@@ -126,11 +126,11 @@ const Contact: React.FC = () => {
           overflow: clip;
           background: var(--contact-bg);
           color: var(--contact-ink);
-          font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+          font-family: "Open Sans", ui-sans-serif, system-ui, sans-serif;
           -webkit-font-smoothing: antialiased;
         }
         .h2c-contact * { box-sizing: border-box; }
-        .h2c-contact .hc-display { font-family: "Space Grotesk", Inter, sans-serif; font-weight: 700; letter-spacing: -.075em; }
+        .h2c-contact .hc-display { font-family: "Sora", "Open Sans", sans-serif; font-weight: 700; letter-spacing: -.075em; }
         .h2c-contact .hc-mono { font-family: "DM Mono", monospace; letter-spacing: .1em; text-transform: uppercase; }
         .h2c-contact .hc-wrap { width: min(100% - 48px, 1480px); margin-inline: auto; }
         .h2c-contact .hc-kicker { display:flex; align-items:center; gap:10px; color:#626964; font: 11px "DM Mono",monospace; letter-spacing:.1em; text-transform:uppercase; }
@@ -140,7 +140,7 @@ const Contact: React.FC = () => {
         .h2c-contact .hc-action-icon { width:38px; height:38px; display:grid; place-items:center; border-radius:50%; background:var(--contact-green); color:var(--contact-ink); }
         .h2c-contact .hc-card { border:1px solid var(--contact-line); background:#fff; transition:border-color .25s ease,transform .25s ease,background .25s ease; }
         .h2c-contact .hc-card:hover { transform:translateY(-3px); border-color:rgba(16,18,17,.4); }
-        .h2c-contact .hc-field { width:100%; min-width:0; border:1px solid var(--contact-line); border-radius:0; background:#F8F9FA; padding:15px 16px; color:var(--contact-ink); font:14px/1.6 Inter,ui-sans-serif,system-ui,sans-serif; outline:none; transition:border-color .2s ease,background .2s ease; }
+        .h2c-contact .hc-field { width:100%; min-width:0; border:1px solid var(--contact-line); border-radius:0; background:#F8F9FA; padding:15px 16px; color:var(--contact-ink); font:14px/1.6 "Open Sans",ui-sans-serif,system-ui,sans-serif; outline:none; transition:border-color .2s ease,background .2s ease; }
         .h2c-contact .hc-field::placeholder { color:#9A9F9B; }
         .h2c-contact .hc-field:hover { border-color:rgba(16,18,17,.3); }
         .h2c-contact .hc-field:focus { border-color:var(--contact-ink); background:#fff; }
@@ -168,7 +168,7 @@ const Contact: React.FC = () => {
         <div className="hc-wrap">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <p className="hc-kicker">Start a conversation</p>
-            <p className="hc-mono text-[10px] text-neutral-500">#2Code Studio / Contact</p>
+            <p className="hc-mono text-[10px] text-neutral-500">Haris Design Studio / Contact</p>
           </div>
 
           <div className="mt-12 grid items-end gap-10 lg:grid-cols-[1.2fr_.8fr] lg:gap-16">
@@ -178,7 +178,7 @@ const Contact: React.FC = () => {
                 <br />
                 <span className="text-neutral-400">Let’s make it</span>
                 <br />
-                happen<span className="text-[#50DC7D]">.</span>
+                happen<span className="text-[#50DC7D]">.</ span>
               </h1>
             </div>
             <div className="hc-fade-up pb-1 lg:pb-3" style={{ animationDelay: "130ms" }}>
@@ -423,7 +423,7 @@ const Contact: React.FC = () => {
     />
 
     <span className="text-xs leading-6 text-neutral-500">
-      I agree that <strong className="font-semibold text-neutral-900">#2Code Studio</strong> may use the information I provide to respond to my project inquiry and contact me regarding it. I understand that WhatsApp will open with my message prepared for review before sending.
+      I agree that <strong className="font-semibold text-neutral-900">Haris Design Studio</strong> may use the information I provide to respond to my project inquiry and contact me regarding it. I understand that WhatsApp will open with my message prepared for review before sending.
     </span>
   </label>
 
@@ -468,7 +468,7 @@ const Contact: React.FC = () => {
             </div>
             <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
               <p className="max-w-md text-sm leading-7 text-white/60 sm:text-base">
-                Find #2Code Studio on the map. We’re based in the Shivamogga
+                Find Haris Design Studio on the map. We’re based in the Shivamogga
                 region and work with teams both locally and remotely.
               </p>
               <a
@@ -486,7 +486,7 @@ const Contact: React.FC = () => {
             <div className="hc-map-shell relative w-full">
               <iframe
                 src={MAP_EMBED_URL}
-                title="#2Code Studio location on Google Maps"
+                title="Haris Design Studio location on Google Maps"
                 className="hc-map-frame"
                 width="600"
                 height="450"
@@ -500,7 +500,7 @@ const Contact: React.FC = () => {
               <div className="flex items-center gap-3">
                 <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-[#50DC7D] text-[#101211]"><MapPin size={18} /></span>
                 <div>
-                  <p className="text-sm font-semibold">#2Code Studio</p>
+                  <p className="text-sm font-semibold">Haris Design Studio</p>
                   <p className="mt-1 text-xs text-white/50">Bhadravathi · Shivamogga · Karnataka, India</p>
                 </div>
               </div>

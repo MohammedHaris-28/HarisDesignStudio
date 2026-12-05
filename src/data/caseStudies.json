@@ -1,0 +1,161 @@
+[
+  {
+    "slug": "switch-board",
+    "number": "01",
+    "name": "Switch Board",
+    "category": "Electrical controls · Product concept",
+    "cardTitle": "A familiar interaction, reconsidered.",
+    "shortDescription": "A contemporary electrical control panel that brings a tactile toggle, a precision rotary regulator and useful environmental information into one considered interface.",
+    "heroImage": "switch-board.png",
+    "gallery": ["switch-board.png"],
+    "overview": "Switch Board explores a more considered approach to an everyday electrical interface. The concept combines the familiarity of a mechanical toggle with a rotary fan regulator and a compact information display, bringing essential controls together in a clean, unified layout.",
+    "story": "Electrical controls are used every day, yet their interfaces are often treated as purely functional fittings. This concept looks at how a familiar switchboard could feel more deliberate and intuitive without losing the directness of physical controls. The design pairs a recognisable toggle action with a smooth rotary interaction and a display that makes selected information easier to read.",
+    "designIntent": "Balance tactile familiarity with a restrained, contemporary appearance. Keep the primary controls visually distinct, make the regulator easy to locate by touch and give the display a clear hierarchy.",
+    "materials": [
+      {"name": "Matte-finish housing", "detail": "Proposed dark, low-gloss enclosure to create a calm visual foundation and help the controls stand out."},
+      {"name": "Metal toggle and rotary detail", "detail": "Proposed brushed or satin-finished metal surfaces for a tactile contrast against the darker body."},
+      {"name": "Display glass", "detail": "A flush, dark display surface with a high-contrast interface for legible status information."}
+    ],
+    "useCases": [
+      "Residential interiors where electrical controls are part of the visible design language.",
+      "Contemporary workspaces and hospitality environments seeking a more considered control interface.",
+      "Concept exploration for integrated switching, fan-speed adjustment and at-a-glance status information."
+    ],
+    "designDetails": [
+      "A classic-style toggle provides a direct, recognisable switching action.",
+      "A rotary regulator creates a tactile way to adjust fan speed.",
+      "The proposed display explores presenting time, temperature and electrical readings in one compact area.",
+      "A restrained dark-and-metal palette gives the panel a precise, architectural character."
+    ],
+    "developmentNotes": "This is a product concept. Electrical architecture, display electronics, safety compliance, thermal performance, installation requirements and manufacturing feasibility would need to be developed and validated with qualified engineering and manufacturing partners.",
+    "tags": ["Industrial design", "Electrical interface", "Product concept", "Control panel"],
+    "status": "Concept study"
+  },
+  {
+    "slug": "bot24",
+    "number": "02",
+    "name": "BOT24",
+    "category": "Companion technology · Product concept",
+    "cardTitle": "A little companion for everyday routines.",
+    "shortDescription": "A compact, expressive AI companion concept imagined to make everyday reminders, planning and wellbeing routines feel more approachable.",
+    "heroImage": "BOT24.jpg",
+    "gallery": ["BOT24.jpg"],
+    "overview": "BOT24 is a portable companion concept that brings a friendly physical presence to everyday organisation. Its expressive screen and approachable form are imagined alongside an app-connected experience for reminders, planning and personal routine support.",
+    "story": "Digital tools can help people organise their day, but reminders and tracking can sometimes feel impersonal or easy to ignore. BOT24 explores a more companion-like interaction: a small device with a changing facial expression, voice interaction and a connected app. The intent is to make routine support feel warmer and easier to engage with, rather than adding another demanding screen to a person's day.",
+    "designIntent": "Create an approachable, portable object with a recognisable personality. Use simple expressions and gentle interaction cues to make routine prompts feel friendly, while keeping the companion's role clear and user-controlled.",
+    "materials": [
+      {"name": "Soft-touch polymer shell", "detail": "Proposed lightweight, durable outer housing with smooth radiused edges for a comfortable portable form."},
+      {"name": "Display module", "detail": "A glossy front display concept for expressive eyes and simple animated facial states."},
+      {"name": "Accent details", "detail": "Small warm-colour accents to add character and create visual continuity across the body."}
+    ],
+    "useCases": [
+      "Gentle prompts for hydration, breaks and daily routines.",
+      "Personal scheduling, alarms and focus-session reminders through a companion app concept.",
+      "Mood check-ins and journalling prompts as part of a broader self-reflection routine.",
+      "A portable desk or bedside companion for people who prefer tangible reminders."
+    ],
+    "designDetails": [
+      "A compact body is intended to be easy to carry and place on a desk or bedside table.",
+      "An expressive face explores changing visual states to communicate simple moods or prompts.",
+      "Voice interaction is envisioned as an additional input and feedback channel.",
+      "An accompanying app is proposed for schedules, reminders, focus sessions and personal logs."
+    ],
+    "developmentNotes": "BOT24 is an early product concept, not a medical or mental-health device. Any wellbeing features would need careful privacy, consent and safety design. Voice, app connectivity, sensors, battery life, accessibility and all software behaviours would require prototyping, technical development and user testing before implementation.",
+    "tags": ["Product concept", "Companion device", "Interaction design", "Wellbeing routines"],
+    "status": "Concept study"
+  },
+  {
+    "slug": "dorsum-watch",
+    "number": "03",
+    "name": "Dorsum Watch",
+    "category": "Wearable object · Product concept",
+    "cardTitle": "A different place to wear time.",
+    "shortDescription": "A minimal timepiece concept that moves beyond the conventional wristwatch, exploring a distinctive placement across the back of the hand.",
+    "heroImage": "dorsum-watch.png",
+    "gallery": ["dorsum-watch.png"],
+    "overview": "Dorsum Watch rethinks the familiar wristwatch silhouette by exploring a timepiece worn across the dorsum—the back of the hand. A minimal dial, stainless-steel structure and fabric band create a distinctive wearable form while keeping the time display central.",
+    "story": "The wristwatch is an established object with a familiar position and form. Dorsum Watch starts with a simple question: what if the relationship between the timepiece and the hand were reconsidered? The concept shifts the visual focus to the back of the hand and uses a fabric strap arrangement to explore a new way of securing and presenting the dial.",
+    "designIntent": "Keep the dial restrained and legible while making the placement itself the defining design move. The combination of a precise metal case, clean dial markings and tactile fabric is intended to balance visual clarity with a more experimental wearing experience.",
+    "materials": [
+      {"name": "Stainless-steel case concept", "detail": "Proposed metal housing with a restrained satin finish and softly considered edges."},
+      {"name": "Woven fabric band", "detail": "A proposed durable textile strap with contrasting woven detail, designed to form the distinctive hand-worn arrangement."},
+      {"name": "Dial and crystal", "detail": "A minimal high-contrast dial beneath a protective transparent cover; exact glass and movement specifications remain to be defined."}
+    ],
+    "useCases": [
+      "A statement wearable for people interested in unconventional accessories.",
+      "A design exploration for fashion, lifestyle and experimental wearable-product collections.",
+      "A starting point for evaluating alternative strap geometry, fit and on-hand ergonomics."
+    ],
+    "designDetails": [
+      "The dial is positioned to sit across the back of the hand rather than in the conventional wristwatch position.",
+      "A fabric band explores an alternative route around the hand for support and fit.",
+      "A stainless-steel case direction gives the concept a precise, durable visual character.",
+      "A restrained dial layout keeps the time display as the primary visual element."
+    ],
+    "developmentNotes": "The concept would require ergonomic studies across hand sizes, movement and strap-retention testing, comfort evaluation, snag-risk assessment, water-resistance decisions and a validated timekeeping module before it could be considered for production.",
+    "tags": ["Wearable design", "Industrial design", "Material exploration", "Timepiece concept"],
+    "status": "Concept study"
+  },
+
+{
+  "slug": "st-01-seat-belt-system",
+  "number": "04",
+  "name": "ST-01",
+  "category": "Automotive safety · Product concept",
+  "cardTitle": "Restraint, rethought.",
+  "shortDescription": "A premium seat belt system concept exploring balanced restraint, intuitive one-touch release and integrated heart-rate monitoring through a distinctive central interface.",
+  "heroImage": "ST-01.png",
+  "gallery": ["ST-01.png"],
+  "overview": "ST-01 explores a more considered approach to vehicle occupant restraint. Its four-direction harness arrangement connects through a central circular interface, creating a unified restraint system designed around the intention of distributing restraint forces across multiple contact points. A proposed one-touch release mechanism and integrated heart-rate sensing introduce an additional layer of interaction and occupant monitoring.",
+  "story": "The conventional seat belt is one of the most familiar safety systems in a vehicle, yet its interaction has remained largely unchanged. ST-01 begins with an exploration of how restraint, accessibility and occupant awareness might be brought together in a more integrated design. Rather than treating the buckle as a simple fastening component, the concept places it at the centre of the system. Four harness connections converge around a distinctive circular housing, while the proposed sensing interface explores how occupant information could become part of the restraint experience.",
+  "designIntent": "Create a visually distinctive restraint system with a clear central interface and a more considered harness arrangement. The design explores distributing restraint forces through multiple strap connections, maintaining a secure fit and making release intuitive through a proposed one-touch mechanism. Integrated heart-rate sensing is intended to explore occupant monitoring and alert functionality without compromising the primary purpose of the restraint system.",
+  "materials": [
+    {
+      "name": "High-strength woven restraint webbing",
+      "detail": "Proposed automotive-grade woven webbing designed for durability, controlled flexibility and secure occupant restraint."
+    },
+    {
+      "name": "Central buckle housing",
+      "detail": "A circular central interface concept featuring a dark brushed-metal visual finish, textured outer surfaces and contrasting metallic accents."
+    },
+    {
+      "name": "Metal strap connectors",
+      "detail": "Proposed reinforced connection hardware designed to integrate the four harness sections with the central assembly."
+    },
+    {
+      "name": "Integrated sensor interface",
+      "detail": "A proposed electronic sensing module within the central housing, with heart-rate monitoring capability to be evaluated during technical development."
+    },
+    {
+      "name": "Quick-release mechanism",
+      "detail": "A proposed intuitive one-touch release interface intended to simplify access and operation. The final mechanism would require dedicated mechanical and safety validation."
+    }
+  ],
+  "useCases": [
+    "A premium automotive restraint-system design exploration.",
+    "An alternative harness and buckle concept for future vehicle interiors.",
+    "An occupant-monitoring interface study combining restraint hardware with sensor technology.",
+    "A starting point for evaluating alternative restraint geometry, fit and user interaction."
+  ],
+  "designDetails": [
+    "Four harness sections converge around a central circular buckle assembly, creating a distinctive restraint layout.",
+    "The multi-direction strap arrangement explores distributing restraint forces across multiple occupant contact areas.",
+    "The central interface is designed as the visual and functional focal point of the system.",
+    "A proposed one-touch opening mechanism explores faster and more intuitive buckle interaction.",
+    "An integrated heart-rate sensor concept explores continuous occupant monitoring.",
+    "The proposed monitoring system could identify readings outside defined thresholds and trigger an alert through an appropriate vehicle interface.",
+    "Textured surfaces, dark finishes and metallic accents establish a premium automotive design language.",
+    "The overall arrangement explores combining restraint hardware, intuitive interaction and occupant awareness within one integrated product."
+  ],
+  "developmentNotes": "ST-01 is a conceptual design study and is not a validated or production-ready automotive safety system. Further development would require automotive restraint-system engineering, crash and dynamic testing, load-distribution analysis, buckle retention and release-force validation, webbing and connector testing, ergonomic studies across occupant sizes, misuse and accidental-release assessment, and compliance with applicable automotive safety standards. The proposed one-touch release must be engineered so that it cannot compromise restraint integrity during normal operation or a collision. Heart-rate sensing would require sensor accuracy evaluation, reliable signal acquisition, alert-threshold definition, false-alert assessment and integration with an appropriate vehicle electronics architecture. The concept must undergo independent technical validation and certification before any real-world vehicle application.",
+  "tags": [
+    "Automotive design",
+    "Safety systems",
+    "Industrial design",
+    "Wearable sensing",
+    "Human-centred design",
+    "Smart mobility"
+  ],
+  "status": "Concept study"
+}
+]

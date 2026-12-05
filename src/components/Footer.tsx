@@ -10,18 +10,17 @@ import {
 const navigationLinks = [
   { name: "Home", path: "/" },
   { name: "About", path: "/about" },
-  { name: "Projects", path: "/projects" },
-  { name: "Clients", path: "/clients" },
+  { name: "Case Studies", path: "/case-studies" },
   { name: "Contact", path: "/contact" },
 ];
 
 const capabilities = [
-  "Website development",
-  "Social media & management",
-  "Video editing",
-  "Graphic design",
-  "Mobile app development",
-  "Custom software & automation",
+  "Industrial Design",
+  "Product Concept & Development",
+  "3D Modeling & Rendering",
+  "Product Visualization",
+  "Prototype Direction",
+  "Packaging & Product Identity",
   "Digital product engineering",
 ];
 
@@ -40,7 +39,7 @@ const socialLinks = [
   },
   {
     name: "Email",
-    href: "mailto:hash2codeteam@gmail.com",
+    href: "mailto:,mohammedharis2805@gmail.com",
     external: false,
     icon: Mail,
   },
@@ -192,24 +191,22 @@ const Footer = () => {
           <div className="lg:col-span-5">
             <Link
               to="/"
-              aria-label="#2Code Studio home"
+              aria-label="Haris Design Studio home"
               className="group inline-flex items-center gap-3 text-white no-underline"
             >
             
               <span className="flex flex-col">
                 <span className="h2c-footer-display text-[27px] font-bold leading-[.9] tracking-[-.07em]">
-                  #2Code<span className="text-[#50DC7D]">Studio</span>
+                  Haris Design <span className="text-[#50DC7D]">Studio</span>
                 </span>
                 <span className="h2c-footer-mono mt-2 text-[8px] text-white/45">
-                  Digital · Creative · Technology
+                  Design · Creative · Technology
                 </span>
               </span>
             </Link>
 
             <p className="mt-7 max-w-md text-sm leading-7 text-white/55 sm:text-[15px]">
-              An independent digital and creative studio bringing design,
-              technology and ideas together to build meaningful experiences
-              for businesses.
+              We turn promising ideas into thoughtful product concepts through industrial design, 3D development and visual storytelling — balancing form, function and the details that make products meaningful.
             </p>
 
             <div className="mt-7 flex items-center gap-2.5">
@@ -245,11 +242,11 @@ const Footer = () => {
             </div>
 
             <a
-              href="mailto:hash2codeteam@gmail.com"
+              href="mailto:mohammedharis2805@gmail.com"
               className="mt-6 inline-flex max-w-full items-center gap-2 break-all text-xs text-white/55 transition-colors hover:text-[#50DC7D]"
             >
               <Mail size={14} className="shrink-0" />
-              hash2codeteam@gmail.com
+              mohammedharis2805@gmail.com
               <ArrowUpRight size={12} />
             </a>
           </div>
@@ -324,7 +321,7 @@ const Footer = () => {
         <div className="flex flex-col gap-5 py-6 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-xs leading-5 text-white/40">
             © {currentYear}{" "}
-            <span className="font-semibold text-white/75">#2Code Studio.</span>{" "}
+            <span className="font-semibold text-white/75">Haris Design Studio.</span>{" "}
             All rights reserved.
           </p>
 

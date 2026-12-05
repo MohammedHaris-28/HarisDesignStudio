@@ -8,15 +8,16 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import MainLayout from "./layouts/MainLayout";
 import Home from "./pages/Home";
 import About from "./pages/About";
-import Members from "./pages/Members";
+
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
-import Projects from "./pages/ProjectsPage";
-import Clients from "./pages/ClientsPage";
+
 import { ScrollToTop } from "./components/ScrollToTop";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import TermsOfService from "./pages/TermsPage";
-import Portfolio from "./pages/Portfolio";
+
+import CaseStudyDetail from "./pages/CaseStudyDetail";
+import CaseStudiesPage from "./pages/CaseStudiesPage";
 
 const queryClient = new QueryClient();
 
@@ -34,16 +35,20 @@ const App = () => (
           <Route element={<MainLayout />}>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<About />} />
-            <Route path="/members" element={<Members />} />
+            
             <Route path="/contact" element={<Contact />} />
-            <Route path="/projects" element={<Projects />} />
-            <Route path="/clients" element={<Clients />} />
+           
+            <Route path="/case-studies" element={<CaseStudiesPage />} />
             <Route path="/privacy" element={<PrivacyPolicy />} />
             <Route path="/terms" element={<TermsOfService />} />
+            <Route
+  path="/case-studies/:slug"
+  element={<CaseStudyDetail />}
+/>
           </Route>
 
           {/* Standalone page without Navbar and Footer */}
-          <Route path="/portfolio" element={<Portfolio />} />
+         
 
           {/* 404 Page */}
           <Route path="*" element={<NotFound />} />

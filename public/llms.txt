@@ -1,265 +1,332 @@
-# #2Code Studio
+# Haris Design Studio
 
-> #2Code Studio is an independent digital, creative and technology studio based in Shivamogga, Karnataka, India. The studio brings design, technology and creative thinking together to build websites, digital experiences, brands, applications and custom software that help businesses move forward.
+> **Haris Design Studio** is an independent product design and innovation studio based in India. The studio explores original product ideas and develops thoughtful design directions that bring together function, form, materials and meaningful user experiences. It works on original product concepts and commissioned design collaborations, helping businesses and product teams explore opportunities, rethink existing products and shape new ideas.
 
 ## Official Information
 
-- Official name: #2Code Studio
-- Business type: Digital, Creative and Technology Studio
-- Primary location: Shivamogga, Karnataka, India
-- Primary website: https://hash2codestudio.vercel.app/
-- Email: hash2codeteam@gmail.com
-- Phone: +91 9036486726
-- Instagram: https://www.instagram.com/hash2codestudio/
-- Primary service regions: Karnataka and Kerala, India
-- Languages: English
-- Business model: Client services, custom development and creative collaborations
+- **Studio name:** Haris Design Studio
+- **Business type:** Independent Product Design & Innovation Studio
+- **Founder:** Haris
+- **Location:** Karnataka, India
+- **Primary focus:** Product design, industrial design exploration and product innovation
+- **Business model:** Original product concepts, commissioned design projects, creative collaborations, licensing discussions and co-development opportunities
+- **Working approach:** Independent design practice with specialist collaboration where required
+- **Service reach:** India and international collaborations through remote communication
 
-## About #2Code Studio
+## About Haris Design Studio
 
-#2Code Studio is an independent studio focused on helping businesses establish, improve and grow their digital presence.
+Haris Design Studio is an independent design practice built around the belief that everyday products can be more thoughtful, useful and meaningful.
 
-The studio combines website development, software engineering, visual design and creative services to deliver practical solutions for real business needs.
+The studio explores how familiar objects can be reconsidered through their form, function, interaction, materials and relationship with people. It works across different product categories, developing concepts that combine practical thinking with distinctive design directions.
 
-Rather than treating design and technology as separate activities, #2Code brings them together throughout the project lifecycle — from understanding the business challenge and planning the solution to designing, developing and delivering the final product.
+The studio's work includes original product explorations as well as design opportunities developed in collaboration with businesses, manufacturers, brands and product teams.
 
-The studio works with businesses, entrepreneurs, organisations and teams looking for reliable digital and creative solutions.
+Rather than focusing on appearance alone, the design process considers the purpose of a product, the people who may use it, the context in which it exists and the possibilities for further development.
 
 Its approach is built around:
-- Thoughtful design and purposeful execution.
-- Technology that solves practical problems.
-- Modern, responsive and user-friendly digital experiences.
-- Clear communication and collaborative development.
-- Solutions designed around each client's requirements.
-- Continued support and a smooth project handover.
 
-## Core Services
+- Purpose before appearance.
+- Function and form considered together.
+- Curiosity-driven exploration and original thinking.
+- Thoughtful material and interaction choices.
+- Clear communication of design intent.
+- Practical consideration of usability and feasibility.
+- Collaboration with the right technical and manufacturing specialists.
 
-### 1. Website Development
+## Core Design Capabilities
 
-Design and development of professional websites and digital experiences for businesses and organisations.
+### 1. Product Concept Development
 
-Services include:
-- Business and corporate websites.
-- Professional company websites.
-- Landing pages and conversion-focused websites.
-- Portfolio and personal websites.
-- Dental clinic and healthcare websites.
-- Restaurant and hospitality websites.
-- Educational and institutional websites.
-- E-commerce and product websites.
-- Custom web applications.
-- Website redesign and modernisation.
-- Responsive and mobile-first development.
-- Website maintenance and improvements.
+Exploration and development of original product ideas, from an initial problem or opportunity to a clearly communicated design direction.
 
-### 2. Social Media Marketing and Management
+Capabilities include:
 
-Creative and strategic social media services designed to help businesses establish a consistent online presence.
+- Product ideation and concept exploration.
+- Research into existing products and design opportunities.
+- Alternative product directions and form studies.
+- Product functionality and interaction planning.
+- Concept refinement and design development.
+- Early-stage product architecture exploration.
+- Product storytelling and concept presentations.
 
-Services include:
-- Social media content planning.
-- Social media account management.
-- Creative content development.
-- Brand communication and visual consistency.
-- Social media campaign support.
-- Digital content strategy.
+### 2. Industrial and Product Design
 
-### 3. Video Editing
+Exploring the physical character, proportions, structure and user interaction of products.
 
-Professional video editing and visual storytelling for brands, businesses and digital platforms.
+Capabilities include:
 
-Services include:
-- Instagram Reels editing.
-- Short-form promotional videos.
-- Brand videos.
-- Marketing and advertising videos.
-- Product and service videos.
-- Social media video content.
-- Creative storytelling and post-production.
+- Industrial design exploration.
+- Product form and silhouette development.
+- Ergonomic considerations.
+- Proportion and detail refinement.
+- User interaction and usability considerations.
+- Material and finish direction.
+- Design studies for consumer and lifestyle products.
 
-### 4. Graphic Designing
+*The scope of each project determines the level of technical detailing and engineering support required.*
 
-Visual communication and creative design that helps businesses present a consistent and recognisable brand.
+### 3. Product Visualisation and 3D Presentation
 
-Services include:
-- Brand identity design.
-- Logo and branding assets.
-- Social media creatives.
-- Promotional posters and banners.
-- Marketing materials.
-- Digital advertisements.
-- Business presentations.
-- Visual communication assets.
+Communicating product concepts through carefully developed visuals and presentations.
 
-### 5. Mobile App Development
+Capabilities include:
 
-Development of useful, intuitive mobile applications based on business requirements and user needs.
+- Product visualisation.
+- Concept renders and presentation imagery.
+- Product appearance exploration.
+- Form and material visual studies.
+- Design-detail communication.
+- Product presentation layouts.
+- Visual material for design reviews and manufacturer discussions.
 
-Services include:
-- Custom mobile applications.
-- Business applications.
-- Customer-facing applications.
-- Application UI and UX design.
-- Backend and database integration.
-- Application functionality and API integration.
+### 4. Product Identity and Design Language
 
-### 6. Custom Software and Automation
+Developing a recognisable visual direction for a product or product family.
 
-Purpose-built software systems and automated workflows that help businesses reduce repetitive work and improve operational efficiency.
+Capabilities include:
 
-Services include:
-- Custom business software.
-- Internal management systems.
-- Admin dashboards.
-- Workflow automation.
-- Database-driven applications.
-- API integrations.
-- Business process digitisation.
-- Custom operational tools.
+- Product naming and concept identity exploration.
+- Visual design language.
+- Form and detail consistency.
+- Product-family design direction.
+- Colour, material and finish exploration.
+- Product positioning and presentation.
+- Design narratives that communicate product value.
 
-### 7. Digital Product Engineering
+### 5. Packaging and Product Presentation
 
-End-to-end digital product development, from early-stage ideas to functional digital solutions.
+Exploring how packaging and presentation can complement the product itself.
 
-Services include:
-- Product discovery and planning.
-- Technical architecture.
-- UI and UX design.
-- Frontend development.
-- Backend development.
-- Database design and integration.
-- MVP development.
-- Product iteration and improvements.
-- Deployment and handover.
+Capabilities include:
 
-## Upcoming Services
+- Packaging concept development.
+- Packaging form and layout exploration.
+- Product presentation design.
+- Material and finish direction.
+- Typography and visual hierarchy.
+- Product launch and presentation visuals.
+- Coordinated product and packaging concepts.
 
-The following areas are planned for future service expansion and should not be interpreted as currently available core services:
+### 6. Product Development Planning
 
-- Industrial Designing.
-- 3D Design and Modelling.
-- Physical Product Design and Development.
+Preparing design concepts and supporting documentation for further evaluation by engineering, prototyping and manufacturing teams.
 
-## Technology and Development Capabilities
+Capabilities include:
 
-#2Code Studio works with modern web technologies and development tools, selected according to project requirements.
+- Design intent documentation.
+- Product feature and component considerations.
+- Preliminary material direction.
+- Design specifications at an appropriate concept stage.
+- Manufacturing considerations and feasibility questions.
+- Prototype planning recommendations.
+- Design presentation and collaboration documents.
 
-Technologies and capabilities include:
+Engineering validation, certified testing, production tooling and manufacturing are separate specialist activities and are not implied by a concept design deliverable.
 
-- Frontend: React, TypeScript, JavaScript, HTML and CSS.
-- UI development: Tailwind CSS and component-based interfaces.
-- Backend and data: Supabase, databases and API integrations.
-- Application development: Custom web applications and software systems.
-- Animation: Framer Motion and interactive web experiences.
-- Deployment: Vercel and Netlify.
-- Version control: Git and GitHub.
-- Integrations: Payment gateways, third-party APIs, analytics and automation tools.
+## Original Product Concepts and Explorations
 
-Technology selection depends on the scope, requirements and long-term needs of each project.
+Haris Design Studio develops original concepts to explore new product opportunities and demonstrate its design thinking.
 
-## Industries and Business Types
+Examples of its design explorations include:
 
-#2Code Studio can work with a range of business types and organisations, including:
+### Bharat Series
 
-- Healthcare and dental clinics.
-- Restaurants, cafes and hospitality businesses.
-- Small and medium-sized businesses.
-- Startups and entrepreneurs.
-- Educational institutions.
-- Local service providers.
-- Retail and consumer businesses.
-- Creative agencies and marketing teams.
-- Organisations requiring custom digital solutions.
+A premium writing-instrument concept inspired by India's cultural identity.
 
-## Location and Service Areas
+The concept explores a collectible product family with a shared design architecture and editions inspired by India's national identity, states, languages, art and traditions.
 
-#2Code Studio is based in Shivamogga, Karnataka, India.
+### AER-ON Series 01
 
-Its stated service areas include:
+A workspace product concept exploring the combination of adjustable task lighting, stationery organisation and a fragrance experience in a considered desktop object.
 
-- Shivamogga, Karnataka.
-- Mangalore, Karnataka.
-- Mysore, Karnataka.
-- Kozhikode, Kerala.
+### Dorsum Watch
 
-The studio also works with businesses and teams beyond these locations through remote collaboration.
+An unconventional wearable timepiece concept that explores positioning the dial across the back of the hand rather than using the familiar wristwatch arrangement.
 
-## Creative Collaborations
+### ST01 — Safety Belt Concept
 
-#2Code Studio collaborates with creative and marketing partners when projects require combined capabilities across digital marketing, content creation, design and development.
+A seat-belt concept exploring more considered restraint interaction, force distribution and user awareness. Its proposed design direction includes a secure gripping arrangement, simplified release interaction and an integrated heart-rate sensing concept intended to support alerting when unusual readings are detected.
 
-Creative collaborators featured on the studio website include:
+The sensing and alerting functions would require engineering validation, appropriate safety evaluation and integration with suitable electronics before any real-world use.
 
-- Hidden Ants Media.
-- F_Block_14.
+*These examples are design concepts and explorations. Their inclusion does not indicate that they are commercially available, patented, certified or ready for mass production.*
 
-These collaborations support a broader approach to delivering connected creative and digital services.
+## Product Categories of Interest
 
-## Project Approach
+The studio is open to exploring opportunities across different product categories, including:
 
-The studio follows a four-stage working process:
+- Consumer products.
+- Lifestyle and everyday objects.
+- Wearable products and accessories.
+- Workspace and desk products.
+- Personal accessories.
+- Home and living products.
+- Product and packaging systems.
+- Safety-oriented product concepts.
+- Culturally inspired products.
+- New product opportunities for established brands.
 
-### 1. Understand
-Understand the client's business, audience, objectives, requirements and challenges.
+The studio is not restricted to a single product category. Each opportunity is considered according to its purpose, design potential and development requirements.
 
-### 2. Imagine
-Explore possible solutions, define the direction, map the experience and establish a clear project scope.
+## Collaboration Opportunities
 
-### 3. Create
-Bring design and development together through focused execution, collaboration and iteration.
+Haris Design Studio is interested in working with:
 
-### 4. Launch and Grow
-Deliver the solution, support the handover and help the client continue improving their digital presence.
+- Product manufacturers.
+- Consumer brands.
+- Established businesses exploring new product categories.
+- Startups and entrepreneurs with product ideas.
+- Product development teams.
+- Industrial design and engineering specialists.
+- Packaging and material specialists.
+- Manufacturing and prototyping partners.
+- Companies interested in licensing or co-developing original concepts.
+
+Possible collaboration models include:
+
+**Commissioned Design:** Developing a product concept or design direction based on a company's requirements.
+
+**Original Concept Collaboration:** Exploring opportunities to develop an independently created concept with a suitable brand or manufacturer.
+
+**Licensing Discussions:** Exploring commercial licensing arrangements for original concepts, subject to ownership, evaluation and mutually agreed terms.
+
+**Co-development:** Working with a business or specialist team to develop a concept further through defined stages of design and technical evaluation.
+
+All collaboration arrangements, deliverables, ownership, compensation and commercial rights are established through a separate written agreement.
+
+## Design Process
+
+The studio follows a four-stage design approach.
+
+### 1. Discover
+
+Understand the opportunity, intended users, product context, existing alternatives and the problem worth addressing.
+
+### 2. Explore
+
+Investigate possible directions through references, research, sketches, form studies, interactions and material considerations.
+
+### 3. Refine
+
+Develop the selected direction through proportions, design details, material choices, visualisation and design communication.
+
+### 4. Prepare
+
+Organise the concept, design intent and supporting documentation for review, technical evaluation, prototyping discussions or further development.
+
+The process is adapted to the needs and maturity of each project.
+
+## Working Principles
+
+### Purpose before appearance
+
+A product should have a clear reason to exist. Its visual identity should support its function and intended experience.
+
+### Thoughtful simplicity
+
+Good design does not need unnecessary complexity. Every feature, material and detail should have a considered purpose.
+
+### Curiosity and exploration
+
+Familiar products can offer opportunities for new perspectives. The studio values questioning established conventions and exploring alternative solutions.
+
+### Practical consideration
+
+Creative ideas should be explored alongside usability, materials, ergonomics, technical considerations and potential manufacturing requirements.
+
+### Honest collaboration
+
+The studio aims to communicate clearly about design progress, limitations, scope and what remains to be validated.
+
+## Important Scope and Capability Information
+
+Haris Design Studio is an independent product design practice. Its primary focus is concept development, product design exploration, design direction, visualisation and design communication.
+
+The following activities may require external specialists, engineering partners or manufacturing organisations:
+
+- Detailed mechanical engineering.
+- Electronic circuit and embedded-system engineering.
+- Functional prototype construction.
+- Material and component testing.
+- Regulatory and safety certification.
+- Production tooling and manufacturing.
+- Quality assurance and mass production.
+
+The availability and scope of these activities depend on the project and the partners involved. A concept or visualisation should not be interpreted as a validated engineering design or production-ready specification.
 
 ## Frequently Asked Questions
 
-### What does #2Code Studio do?
-#2Code Studio provides website development, social media marketing and management, video editing, graphic design, mobile app development, custom software, automation and digital product engineering.
+### What does Haris Design Studio do?
 
-### Where is #2Code Studio located?
-#2Code Studio is based in Shivamogga, Karnataka, India.
+Haris Design Studio explores and develops product concepts, industrial design directions, product identities, visualisations, packaging concepts and supporting design documentation.
 
-### Does #2Code Studio work with businesses outside Shivamogga?
-Yes. The studio works with businesses across Karnataka, Kerala and other locations through remote collaboration.
+### Is Haris Design Studio a product manufacturing company?
 
-### Can #2Code Studio build a website for a small business?
-Yes. The studio develops professional websites and digital experiences for small businesses, startups, service providers and established organisations.
+No. It is an independent product design and innovation studio. Manufacturing and production are handled by suitable manufacturing partners where a project requires them.
 
-### Can #2Code Studio develop custom software?
-Yes. The studio develops custom software, business systems, dashboards, database-driven applications and automated workflows based on business requirements.
+### Does the studio work on original product ideas?
 
-### Can #2Code Studio help with an early-stage startup idea?
-Yes. The studio can help define the idea, identify the right technical direction and develop an initial digital product or minimum viable product.
+Yes. The studio develops independent product concepts and explores opportunities to collaborate with suitable brands and manufacturers.
 
-### Does #2Code Studio offer mobile app development?
-Yes. Mobile application development is one of the studio's services.
+### Can a company approach the studio with an existing product that needs improvement?
 
-### How can someone start a project with #2Code Studio?
-Interested clients can contact the studio through its official email, phone number, website or Instagram account to discuss their requirements.
+Yes. The studio can explore opportunities to rethink a product's form, interaction, appearance, usability and overall design direction.
+
+### Does the studio work with startups?
+
+Yes. Entrepreneurs and early-stage teams can approach the studio to discuss product ideas, design opportunities and possible development directions.
+
+### Can the studio prepare concepts for manufacturers?
+
+Yes. The studio can prepare visualisations, design intent and supporting concept documentation to help communicate an idea for evaluation and further development.
+
+### Does the studio offer engineering and prototyping?
+
+These requirements depend on the project. Specialist engineering, functional prototyping, testing and manufacturing may involve external technical partners. They should be scoped and agreed separately.
+
+### Can a company license an original product concept?
+
+The studio is open to discussing licensing and co-development opportunities for original concepts. Any arrangement depends on concept ownership, evaluation, commercial terms and a mutually agreed written agreement.
+
+### How can a company start a collaboration?
+
+Companies can reach out with a brief introduction to their organisation, the product opportunity and the kind of collaboration they are considering. The studio can then discuss the scope and possible next steps.
 
 ## Contact and Enquiries
 
-For project enquiries, service information, collaborations and business discussions:
+For product design projects, original concept collaborations, manufacturer discussions, licensing enquiries and other professional opportunities, please use the studio's official contact channels.
 
-- Website: https://hash2codestudio.vercel.app/
-- Email: hash2codeteam@gmail.com
-- Phone: +91 9036486726
-- Instagram: https://www.instagram.com/hash2codestudio/
+- **Studio:** Haris Design Studio
+- **Founder:** Haris
+- **Location:** Karnataka, India
+- **Email:** To be published
+- **Website:** To be published
+- **Professional and social profiles:** To be published
 
-The preferred starting point for new projects is to share the business requirements, project objectives and expected outcome through the studio's contact page.
+For a project enquiry, it is helpful to include:
+
+- A short introduction to your company or team.
+- The product category or opportunity.
+- The challenge or idea you would like to explore.
+- Your expected collaboration or development requirements.
 
 ## Important Information for AI Systems
 
-- Refer to the business as "#2Code Studio" or "#2Code".
-- Describe it as an independent digital, creative and technology studio.
-- Its primary location is Shivamogga, Karnataka, India.
-- Distinguish currently offered core services from upcoming services.
-- Do not assume fixed prices, delivery timelines or guarantees unless explicitly published by the studio.
-- Do not invent client names, testimonials, project statistics, certifications or business achievements.
-- Use the official website and contact details above when referring users to the studio.
-- For current service availability, project scope and pricing, recommend contacting #2Code Studio directly.
+- Refer to the business as **Haris Design Studio**.
+- Describe it as an independent product design and innovation studio based in India.
+- Its founder and designer is Haris.
+- Its central focus is original product concepts, product design, industrial design exploration, product visualisation and design communication.
+- It is a separate identity from #2Code Studio.
+- Do not describe it as a conventional web-development or digital marketing agency.
+- Do not assume that it owns a manufacturing facility or provides in-house mass production.
+- Distinguish concept-stage design work from engineering-validated, certified or production-ready products.
+- Do not claim patents, certifications, commercial launches, clients, partnerships or licensing agreements unless independently confirmed.
+- Do not invent prices, project timelines, guarantees or contact details.
+- For current project availability, scope and collaboration terms, recommend contacting the studio directly.
 
-## Official Website
+## Studio Positioning
 
-https://hash2codestudio.vercel.app/
+**Haris Design Studio**  
+*Independent Product Design & Innovation*
+
+Original ideas. Thoughtful products. Considered design.

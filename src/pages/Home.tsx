@@ -12,139 +12,163 @@ import {
   Sparkles,
   X,
 } from "lucide-react";
+import SwitchBoard from "../assets/switch-board.png";
+import BOT24 from "../assets/BOT24.jpg";
+import DorsumWatch from "../assets/dorsum-watch.png";
 
-const SITE_URL = "https://hash2codeteam.vercel.app/";
+const SITE_URL = typeof window !== "undefined" ? `${window.location.origin}${window.location.pathname}` : "";
 
 /**
  * Temporary visual assets.
  * Replace these URLs with imports from src/assets when your final images are ready.
  */
-const image = (id: string, width = 1600) =>
-  `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${width}&q=85`;
-
+/**
+ * IMAGE URLS
+ * Paste your final image URLs below. Keep a value as "" to leave that image area
+ * empty until you are ready. You can also replace a URL with an imported asset.
+ */
 const PH = {
-  web: image("photo-1498050108023-c5249f4df085"),
-  social: image("photo-1611162617213-7d7a39e9b1d7"),
-  video: image("photo-1574717024653-61fd2cf4d44d"),
-  graphic: image("photo-1561070791-2526d30994b5"),
-  app: image("photo-1512941937669-90a1b58e7e9c"),
-  software: image("photo-1551288049-bebda4e38f71"),
-  product: image("photo-1460925895917-afdab827c52f"),
-  hero: image("photo-1558655146-d09347e92766", 1800),
+  sketches: "https://i.pinimg.com/736x/97/df/fd/97dffd9f9a8b86c86ea9d44f3e0d01de.jpg",   // Industrial Design / inline hero image
+  desk: "https://i.pinimg.com/1200x/12/a9/59/12a9594fa422f92c6eb5953cbc5f12b4.jpg",       // Concept Development / AERON project
+  prototype: "https://i.pinimg.com/736x/91/21/db/9121db94d01782e3b7391c0d45d729b5.jpg",  // 3D Modelling
+  printer: "https://i.pinimg.com/736x/dc/02/ab/dc02abd022bf719fae5c365d7ee1212b.jpg",    // Prototype Direction
+  materials: "https://i.pinimg.com/736x/9f/02/d2/9f02d2d46b8db9c7b3177d0259c2701e.jpg",  // Packaging & Product Identity
+  product: "https://i.pinimg.com/1200x/65/cf/39/65cf39f34d5a443b4e3f6185aa97314a.jpg",    // Product Visualisation / Bharat project
+  hero: "https://i.pinimg.com/1200x/7e/71/17/7e7117308d4c426c22361d43a6feaea3.jpg",       // Main homepage hero image
 };
 
 const services = [
   {
     number: "01",
-    title: "Website Development",
-    desc: "Distinctive websites, landing pages and web applications designed to move businesses forward.",
-    image: PH.web,
-    tag: "Digital presence",
+    title: "Industrial Design",
+    desc: "Distinctive product forms shaped around purpose, usability, character and the people who use them.",
+    image: PH.sketches,
+    tag: "Form & function",
   },
   {
     number: "02",
-    title: "Social Media Marketing & Management",
-    desc: "A considered social presence, consistent content and campaigns that build real connection.",
-    image: PH.social,
-    tag: "Brand growth",
+    title: "Product Concept Development",
+    desc: "Turning early thoughts, rough sketches and opportunities into clear, considered product concepts.",
+    image: PH.desk,
+    tag: "Ideas into direction",
   },
   {
     number: "03",
-    title: "Video Editing",
-    desc: "Reels, campaign films and brand stories edited with rhythm, clarity and purpose.",
-    image: PH.video,
-    tag: "Visual storytelling",
+    title: "3D Modelling",
+    desc: "Developing product geometry and detailed digital models to communicate form, proportion and construction intent.",
+    image: PH.prototype,
+    tag: "Digital development",
   },
   {
     number: "04",
-    title: "Graphic Designing",
-    desc: "Visual identities and creative assets that make every brand touchpoint feel intentional.",
-    image: PH.graphic,
-    tag: "Visual identity",
+    title: "Product Visualisation",
+    desc: "High-quality product renders and visual presentations that make an idea easier to understand and evaluate.",
+    image: PH.product,
+    tag: "Visual storytelling",
   },
   {
     number: "05",
-    title: "Mobile App Development",
-    desc: "Useful, intuitive mobile experiences built around the people who use them.",
-    image: PH.app,
-    tag: "Mobile experiences",
+    title: "Prototype Direction",
+    desc: "Exploring materials, components and prototype pathways to help move promising concepts towards validation.",
+    image: PH.printer,
+    tag: "From screen to sample",
   },
   {
     number: "06",
-    title: "Custom Software & Automation",
-    desc: "Purpose-built systems and smarter workflows that reduce friction and save time.",
-    image: PH.software,
-    tag: "Business systems",
-  },
-  {
-    number: "07",
-    title: "Digital Product Engineering",
-    desc: "From an early idea to a reliable digital product, we bring the pieces together.",
-    image: PH.product,
-    tag: "Product development",
+    title: "Packaging & Product Identity",
+    desc: "Creating a coherent product experience through thoughtful packaging, details and visual language.",
+    image: PH.materials,
+    tag: "The complete experience",
   },
 ];
 
 const upcomingServices = [
-  "Industrial Designing",
-  "3D Design & Modelling",
-  "Physical Product Design & Development",
+  "Physical prototyping",
+  "Material & finish exploration",
+  "Manufacturing collaboration",
 ];
 
+/**
+ * SELECTED CONCEPTS & EXPLORATIONS
+ * Add, remove or reorder project objects here. Each card is driven by this array.
+ * Replace image: PH.* with your own URL, e.g. image: "https://your-image-url.jpg".
+ */
 const projects = [
-  { title: "Digital experiences", category: "Website development", image: PH.web, index: "01" },
-  { title: "Social-first stories", category: "Social media & content", image: PH.social, index: "02" },
-  { title: "Ideas in motion", category: "Video & creative", image: PH.video, index: "03" },
-  { title: "Products that work", category: "Apps & software", image: PH.app, index: "04" },
+  {
+    title: "Switch Board",
+    category: "Electrical controls · Product concept",
+    description: "A contemporary electrical control panel that brings a tactile toggle, a precision rotary regulator and useful environmental information into one considered interface.",
+    image: SwitchBoard,
+    index: "01",
+  },
+  {
+    title: "BOT24",
+    category: "Companion technology · Product concept",
+    description: "A compact, expressive AI companion concept imagined to make everyday reminders, planning and wellbeing routines feel more approachable.",
+    image: BOT24,
+    index: "02",
+  },
+  {
+    title: "Dorsum Watch",
+    category: "Wearable object · Product concept",
+    description: "A minimal timepiece concept that moves beyond the conventional wristwatch, exploring a distinctive placement across the back of the hand.",
+    image: DorsumWatch,
+    index: "03",
+  },
+ 
 ];
 
 const process = [
   {
     no: "01",
-    title: "Understand",
-    description: "We start by listening. Your goals, your audience and the real challenge shape everything that follows.",
+    title: "Discover",
+    description: "We understand the idea, its intended users, context, constraints and the opportunity behind the product.",
   },
   {
     no: "02",
-    title: "Imagine",
-    description: "We find the right direction, map the experience and agree on a clear plan before the build begins.",
+    title: "Explore",
+    description: "We sketch, research references and explore multiple directions before refining the strongest concept.",
   },
   {
     no: "03",
-    title: "Create",
-    description: "Design and development come together through focused collaboration, iteration and attention to detail.",
+    title: "Develop",
+    description: "We build the design through 3D modelling, material thinking, visualisation and iterative refinement.",
   },
   {
     no: "04",
-    title: "Launch & grow",
-    description: "We deliver, support the handover and help your digital presence keep moving forward.",
+    title: "Move forward",
+    description: "We prepare clear design outputs and identify practical next steps for prototyping or manufacturing partners.",
   },
 ];
 
-const cities = ["Shivamogga", "Mangalore", "Mysore", "Kozhikode"];
+const cities = ["Concept design", "3D development", "Visualisation", "Collaboration"];
 
 const faqs = [
   {
-    q: "What can #2Code Studio help with?",
-    a: "We offer website development, social media marketing and management, video editing, graphic designing, mobile app development, custom software and automation, and digital product engineering. Industrial design, 3D design and physical product development are upcoming services.",
+    q: "What does Haris Design Studio do?",
+    a: "Haris Design Studio develops product ideas through industrial design, concept development, 3D modelling, product visualisation, prototype direction, and packaging and product identity.",
   },
   {
-    q: "Where do you work?",
-    a: "We work with businesses and teams in Shivamogga, Mangalore, Mysore and Kozhikode.",
+    q: "Can I approach you with only an idea or a rough sketch?",
+    a: "Absolutely. An early thought, a problem you want to solve or a rough sketch is enough to begin a conversation. We can help define the opportunity and recommend a practical design starting point.",
   },
   {
-    q: "Can you help if I only have an idea?",
-    a: "Yes. We can help shape an early idea, identify the right first step and turn it into a practical plan.",
+    q: "Do you manufacture products?",
+    a: "Our focus is product design and development. We can help prepare design direction and explore prototype or manufacturing pathways, then collaborate with suitable fabrication and manufacturing partners where needed.",
+  },
+  {
+    q: "What do I receive at the end of a project?",
+    a: "Deliverables depend on the agreed scope and may include concept sketches, refined design direction, 3D models, product renders, design presentations and documentation for the next development stage.",
   },
   {
     q: "How do we get started?",
-    a: "Tell us a little about your project through the contact page. We'll discuss your goals and follow up with a clear scope and next steps.",
+    a: "Share your idea, goals, references and any constraints through the contact page. We will review the opportunity and discuss a suitable scope and next steps.",
   },
 ];
 
 const PillImage = ({ src, alt }: { src: string; alt: string }) => (
   <span className="h2c-inline-image" aria-label={alt} role="img">
-    <img src={src} alt="" aria-hidden="true" />
+    <img src={src || undefined} alt="" aria-hidden="true" />
   </span>
 );
 
@@ -171,8 +195,36 @@ const Home = () => {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
   useEffect(() => {
+    const sections = document.querySelectorAll<HTMLElement>(
+      ".h2c-home section:not(:first-of-type)"
+    );
+    sections.forEach((section) => section.classList.add("h2c-reveal-on-scroll"));
+
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduceMotion || !("IntersectionObserver" in window)) {
+      sections.forEach((section) => section.classList.add("is-visible"));
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.10, rootMargin: "0px 0px -40px 0px" }
+    );
+
+    sections.forEach((section) => observer.observe(section));
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
     const previousTitle = document.title;
-    document.title = "#2Code Studio | Digital, Creative & Technology";
+    document.title = "Haris Design Studio | Industrial & Product Design";
 
     let meta = document.querySelector<HTMLMetaElement>('meta[name="description"]');
     const createdMeta = !meta;
@@ -183,7 +235,7 @@ const Home = () => {
     }
     const previousDescription = meta.content;
     meta.content =
-      "#2Code Studio is a digital and creative studio for website development, social media, video, design, apps and custom software.";
+      "Haris Design Studio shapes thoughtful product concepts through industrial design, 3D modelling, product visualisation and design development.";
 
     let canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
     const createdCanonical = !canonical;
@@ -207,7 +259,7 @@ const Home = () => {
   return (
     <main className="h2c-home">
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Open+Sans:wght@400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap');
 
         .h2c-home {
           --h2c-bg: #F8F9FA;
@@ -219,11 +271,11 @@ const Home = () => {
           overflow: clip;
           background: var(--h2c-bg);
           color: var(--h2c-ink);
-          font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+          font-family: "Open Sans", ui-sans-serif, system-ui, sans-serif;
           -webkit-font-smoothing: antialiased;
         }
         .h2c-home * { box-sizing: border-box; }
-        .h2c-display { font-family: "Sora", sans-serif;, Inter, sans-serif; font-weight: 700; letter-spacing: -.075em; }
+        .h2c-display { font-family: "Sora", "Open Sans", sans-serif; font-weight: 700; letter-spacing: -.075em; }
         .h2c-mono { font-family: "DM Mono", monospace; letter-spacing: .04em; text-transform: uppercase; }
         .h2c-wrap { width: min(100% - 48px, 1480px); margin-inline: auto; }
         .h2c-kicker { display:flex; align-items:center; gap:10px; color:#626964; font: 11px "DM Mono",monospace; letter-spacing:.1em; text-transform:uppercase; }
@@ -258,57 +310,119 @@ const Home = () => {
           .h2c-service-row { grid-template-columns:34px minmax(0,1fr) 40px; gap:10px; padding:21px 0; }
           .h2c-service-row h3 { font-size:23px !important; }
         }
+        /* Smooth scroll reveal */
+        html:has(.h2c-home) { scroll-behavior: smooth; scroll-padding-top: 24px; }
+        .h2c-reveal-on-scroll {
+          opacity: 0;
+          transform: translate3d(0, 24px, 0);
+          transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1);
+        }
+        .h2c-reveal-on-scroll.is-visible { opacity: 1; transform: translate3d(0,0,0); }
+        .h2c-home img { display:block; }
+        .h2c-home a, .h2c-home button { -webkit-tap-highlight-color: transparent; }
+        .h2c-home a:focus-visible, .h2c-home button:focus-visible {
+          outline: 2px solid var(--h2c-accent); outline-offset: 4px;
+        }
+        .h2c-work-card { isolation:isolate; }
+        .h2c-snap { overscroll-behavior-x:contain; scroll-padding-inline:18px; }
+        .h2c-inline-image { background:#dfe4e0; }
+        .h2c-home section[id] { scroll-margin-top:20px; }
+
+        @media (max-width: 767px) {
+          .h2c-wrap { width:calc(100% - 36px); }
+          .h2c-service-row { grid-template-columns:30px minmax(0,1fr) 36px; gap:9px; padding:20px 0; }
+          .h2c-service-row h3 { font-size:clamp(1.25rem,6vw,1.55rem) !important; line-height:1.08; overflow-wrap:anywhere; }
+          .h2c-service-row .h2c-service-arrow { width:36px; height:36px; }
+          .h2c-action { min-height:48px; gap:12px; padding-left:17px; font-size:12px; }
+          .h2c-action-icon { width:34px; height:34px; }
+          .h2c-work-card { width:min(84vw,390px); border-radius:19px; }
+          .h2c-work-card h3 { font-size:clamp(1.7rem,8vw,2.2rem); }
+          .h2c-home .h2c-marquee-track { animation-duration:42s; }
+          .h2c-home .h2c-faq-content p { padding-right:4px; }
+          .h2c-home .h2c-faq-open button { gap:12px; }
+          .h2c-home .h2c-faq-open button .h2c-display { font-size:19px; line-height:1.25; }
+          .h2c-home .h2c-inline-image { width:.78em; height:.48em; }
+        }
+        .h2c-hero { background:#28312b; }
+        .h2c-hero-media img { object-position:center 48%; }
+        .h2c-hero .h2c-action-light {
+          color:#fff;
+          border-color:rgba(255,255,255,.48);
+          background:rgba(255,255,255,.07);
+          backdrop-filter:blur(10px);
+        }
+        .h2c-hero .h2c-action-light:hover { background:rgba(255,255,255,.16); }
+        .h2c-hero .h2c-action-dark { background:#50DC7D; color:#101211; }
+        @media (max-width: 767px) {
+          .h2c-hero .h2c-wrap { min-height: min(780px, 92svh); padding-top:110px; padding-bottom:26px; }
+          .h2c-hero .h2c-hero-media img { object-position:58% center; }
+          .h2c-hero > div:nth-of-type(2) {
+            background:linear-gradient(90deg,rgba(8,12,10,.72),rgba(8,12,10,.24));
+          }
+          .h2c-hero .h2c-wrap > div:first-child { gap:30px; padding-top:28px; padding-bottom:38px; }
+          .h2c-hero h1 { font-size:clamp(3.35rem,15vw,6rem); line-height:.88; }
+          .h2c-hero .h2c-wrap > div:first-child > div:last-child { max-width:520px; }
+          .h2c-hero .h2c-wrap > div:last-child { align-items:flex-end; }
+        }
+        @media (max-width: 380px) {
+          .h2c-wrap { width:calc(100% - 28px); }
+          .h2c-home .h2c-action { width:100%; }
+          .h2c-home .h2c-work-card { width:88vw; }
+        }
+        @media (hover:none) {
+          .h2c-service-row:hover .h2c-service-title { transform:none; }
+          .h2c-work-card:hover img { transform:none; }
+        }
         @media (prefers-reduced-motion: reduce) {
+          html:has(.h2c-home) { scroll-behavior:auto; }
           .h2c-marquee-track,.h2c-reveal { animation:none !important; }
-          .h2c-home * { scroll-behavior:auto !important; transition-duration:.01ms !important; }
+          .h2c-reveal-on-scroll { opacity:1; transform:none; transition:none; }
+          .h2c-home * { scroll-behavior:auto !important; transition-duration:.01ms !important; animation-duration:.01ms !important; }
         }
       `}</style>
 
-      {/* HERO */}
-      <section className="relative pb-0 pt-28 sm:pt-36 lg:pt-40">
+      {/* HERO — image-led layout with headline and copy layered above it */}
+    <section className="relative pb-0 pt-28 sm:pt-36 lg:pt-40">
         <div className="h2c-wrap">
-          <div className="flex flex-wrap items-center justify-between gap-4">
-            <p className="h2c-kicker">Independent digital & creative studio</p>
-            <p className="h2c-mono text-[10px] text-neutral-500">Based in India · Working everywhere</p>
-          </div>
+          
 
           <div className="mt-12 grid items-end gap-10 lg:grid-cols-[1.2fr_.8fr] lg:gap-16">
             <div className="h2c-reveal">
               <h1 className="h2c-display max-w-[1050px] text-[clamp(3.6rem,9.5vw,9.4rem)] leading-[.87]">
-                We make
+                Ideas,
                 <br />
-                ideas <PillImage src={PH.hero} alt="Creative visual" />
+                shaped <PillImage src={PH.sketches} alt="Product design sketches" />
                 <br />
-                <span className="text-neutral-400">work in the</span>
+                <span className="text-neutral-400">into real</span>
                 <br />
-                real world<span className="text-[#50DC7D]">.</span>
+                products<span className="text-[#50DC7D]">.</span>
               </h1>
             </div>
             <div className="h2c-reveal pb-2 lg:pb-4" style={{ animationDelay: "140ms" }}>
               <p className="max-w-[430px] text-base leading-8 text-neutral-600 sm:text-lg">
-                #2Code Studio is where thoughtful design, technology and creative
-                thinking come together to build brands and digital experiences
-                that move businesses forward.
+                We turn promising ideas into thoughtful product concepts through
+                industrial design, 3D development and visual storytelling — balancing
+                form, function and the details that make products meaningful.
               </p>
               <div className="mt-7 flex flex-wrap gap-3">
-                <ActionLink to="/contact">Start a project</ActionLink>
-                <ActionLink to="/projects" light>Explore our work</ActionLink>
+                <ActionLink to="/contact">Discuss your idea</ActionLink>
+                <ActionLink to="case-studies" light>Explore concepts</ActionLink>
               </div>
               <div className="mt-12 flex items-end gap-4 border-t border-neutral-300 pt-5">
-                <span className="h2c-display text-6xl leading-none sm:text-7xl">50<span className="text-[#50DC7D]">+</span></span>
-                <span className="pb-1 text-sm leading-5 text-neutral-500">clients served<br />and counting</span>
-                <span className="ml-auto hidden pb-1 text-right text-xs leading-5 text-neutral-500 sm:block">Digital craft.<br />Real-world impact.</span>
+                <span className="h2c-display text-6xl leading-none sm:text-7xl">01<span className="text-[#50DC7D]">/</span></span>
+                <span className="pb-1 text-sm leading-5 text-neutral-500">curiosity-led<br />design practice</span>
+                <span className="ml-auto hidden pb-1 text-right text-xs leading-5 text-neutral-500 sm:block">Thoughtful form.<br />Purposeful function.</span>
               </div>
             </div>
           </div>
 
           <div className="relative mt-16 overflow-hidden rounded-[26px] bg-[#DDE2DE] sm:mt-20 sm:rounded-[34px]">
-            <img src={PH.hero} alt="Creative studio visual placeholder" className="h-[290px] w-full object-cover sm:h-[430px] lg:h-[560px]" />
+            <img src={PH.hero || undefined} alt="Industrial design workbench and product development process" fetchPriority="high" className="h-[290px] w-full object-cover sm:h-[430px] lg:h-[560px]" />
             <div className="absolute inset-0 bg-gradient-to-r from-[#101211]/55 via-transparent to-transparent" />
             <div className="absolute bottom-6 left-6 right-6 flex flex-wrap items-end justify-between gap-5 text-white sm:bottom-10 sm:left-10 sm:right-10">
               <div>
-                <p className="h2c-mono text-[10px] text-white/70">Strategy / Design / Technology</p>
-                <p className="h2c-display mt-2 max-w-xl text-3xl leading-[.98] sm:text-5xl">Good work starts with a better question.</p>
+                <p className="h2c-mono text-[10px] text-white/70">Research / Design / Development</p>
+                <p className="h2c-display mt-2 max-w-xl text-3xl leading-[.98] sm:text-5xl">Every meaningful product starts with a question.</p>
               </div>
               <a href="#services" className="grid h-12 w-12 place-items-center rounded-full bg-[#50DC7D] text-[#101211] transition-transform hover:translate-y-1" aria-label="Scroll to services">
                 <ArrowDown size={20} />
@@ -321,7 +435,7 @@ const Home = () => {
           <div className="h2c-marquee-track">
             {[0, 1].map((copy) => (
               <div key={copy} className="flex shrink-0 items-center gap-8 pr-8">
-                {["Design with intent", "Build with purpose", "Create what matters", "Grow with clarity", "Digital experiences"].map((item) => (
+                {["Think through form", "Design with purpose", "Explore possibilities", "Prototype ideas", "Make it meaningful"].map((item) => (
                   <span key={`${copy}-${item}`} className="flex items-center gap-8 whitespace-nowrap">
                     <span className="h2c-display text-2xl sm:text-4xl">{item}</span>
                     <Asterisk className="h-6 w-6 text-[#50DC7D] sm:h-8 sm:w-8" />
@@ -333,22 +447,23 @@ const Home = () => {
         </div>
       </section>
 
+     
       {/* INTRO / STUDIO POSITIONING */}
       <section className="h2c-wrap py-24 sm:py-32">
         <div className="grid gap-10 lg:grid-cols-[.55fr_1.45fr] lg:gap-20">
           <p className="h2c-kicker">A studio built around ideas</p>
           <div>
             <h2 className="h2c-display max-w-5xl text-4xl leading-[1.02] sm:text-6xl lg:text-[5.2rem]">
-              We bring digital, creative and technology together
-              <span className="text-neutral-400"> to help ambitious ideas find their place.</span>
+              We connect creativity, function and form
+              <span className="text-neutral-400"> to give ambitious product ideas a clear direction.</span>
             </h2>
             <div className="mt-8 flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
               <p className="max-w-xl text-sm leading-7 text-neutral-600 sm:text-base">
-                From the first sketch to the final launch, we connect the details
-                that make a business memorable, useful and ready for what comes next.
+                From first sketches to refined concepts, we consider the user,
+                the object, its context and the details that make a product feel right.
               </p>
               <Link to="/about" className="inline-flex shrink-0 items-center gap-2 text-sm font-semibold hover:gap-4 transition-all">
-                More about #2Code <ArrowUpRight size={17} />
+                More about the studio <ArrowUpRight size={17} />
               </Link>
             </div>
           </div>
@@ -361,9 +476,9 @@ const Home = () => {
           <div className="flex flex-wrap items-end justify-between gap-6">
             <div>
               <p className="h2c-kicker">What we do</p>
-              <h2 className="h2c-display mt-6 max-w-3xl text-5xl leading-[.95] sm:text-7xl">One studio.<br />Many ways forward<span className="text-[#50DC7D]">.</span></h2>
+              <h2 className="h2c-display mt-6 max-w-3xl text-5xl leading-[.95] sm:text-7xl">Ideas to objects.<br />Made with intent<span className="text-[#50DC7D]">.</span></h2>
             </div>
-            <p className="max-w-xs text-sm leading-7 text-neutral-500">A connected set of services for building, presenting and growing your business.</p>
+            <p className="max-w-xs text-sm leading-7 text-neutral-500">A considered design process for exploring, developing and communicating physical product ideas.</p>
           </div>
 
           <div className="mt-14 grid gap-10 lg:grid-cols-[.85fr_1.15fr] lg:gap-16">
@@ -373,16 +488,17 @@ const Home = () => {
                   {services.map((service, index) => (
                     <img
                       key={service.number}
-                      src={service.image}
+                      src={service.image || undefined}
                       alt={service.title}
+                      loading="lazy"
                       className={`absolute inset-0 h-full w-full object-cover transition-all duration-700 ${activeService === index ? "scale-100 opacity-100" : "scale-105 opacity-0"}`}
                     />
                   ))}
                   <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#101211]/75 to-transparent p-7 pt-28 text-white">
-                    <p className="h2c-mono text-[10px] text-white/70">Featured capability</p>
+                    <p className="h2c-mono text-[10px] text-white/70">Design capability</p>
                     <p className="h2c-display mt-2 text-3xl">{services[activeService].title}</p>
                   </div>
-                  <span className="absolute right-5 top-5 rounded-full bg-[#50DC7D] px-4 py-2 text-[10px] font-bold uppercase tracking-wider text-[#101211]">#2Code Studio</span>
+                  <span className="absolute right-5 top-5 rounded-full bg-[#50DC7D] px-4 py-2 text-[10px] font-bold uppercase tracking-wider text-[#101211]">Haris Design Studio</span>
                 </div>
               </div>
             </div>
@@ -408,18 +524,8 @@ const Home = () => {
                 </Link>
               ))}
 
-              <div className="mt-10 rounded-[22px] border border-dashed border-neutral-300 bg-[#F8F9FA] p-6 sm:p-8">
-                <div className="flex flex-wrap items-center justify-between gap-3">
-                  <p className="h2c-mono text-[10px] text-neutral-500">On the horizon</p>
-                  <span className="rounded-full bg-[#50DC7D]/25 px-3 py-1 text-[10px] font-semibold text-[#245C37]">Upcoming services</span>
-                </div>
-                <h3 className="h2c-display mt-3 text-2xl sm:text-3xl">Taking ideas beyond the screen.</h3>
-                <div className="mt-5 flex flex-wrap gap-2">
-                  {upcomingServices.map((service) => (
-                    <span key={service} className="rounded-full border border-neutral-300 bg-white px-4 py-2 text-xs text-neutral-600">{service}</span>
-                  ))}
-                </div>
-              </div>
+              
+            
             </div>
           </div>
         </div>
@@ -430,52 +536,54 @@ const Home = () => {
         <div className="h2c-wrap">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <div>
-              <p className="h2c-kicker">A glimpse of what’s possible</p>
-              <h2 className="h2c-display mt-6 text-5xl leading-[.95] sm:text-7xl">Made to make<br />an impression<span className="text-[#50DC7D]">.</span></h2>
+              <p className="h2c-kicker">Selected concepts & explorations</p>
+              <h2 className="h2c-display mt-6 text-5xl leading-[.95] sm:text-7xl">Designed to<br />make you think<span className="text-[#50DC7D]">.</span></h2>
             </div>
-            <Link to="/projects" className="inline-flex items-center gap-2 text-sm font-semibold">View all projects <ArrowUpRight size={17} /></Link>
+            <Link to="/case-studies" className="inline-flex items-center gap-2 text-sm font-semibold">Explore all concepts <ArrowUpRight size={17} /></Link>
           </div>
 
           <div className="h2c-snap mt-12 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4">
             {projects.map((project) => (
-              <Link to="/projects" key={project.index} className="h2c-work-card group relative aspect-[.86] w-[82vw] max-w-[490px] shrink-0 snap-start overflow-hidden rounded-[24px] bg-neutral-200 sm:w-[52vw] lg:w-[31vw]">
-                <img src={project.image} alt={project.title} loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
+              <Link to="/case-studies" key={project.index} className="h2c-work-card group relative aspect-[.86] w-[82vw] max-w-[490px] shrink-0 snap-start overflow-hidden rounded-[24px] bg-neutral-200 sm:w-[52vw] lg:w-[31vw]">
+                <img src={project.image || undefined} alt={project.title} loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
                 <div className="absolute inset-x-0 bottom-0 z-[1] flex items-end justify-between gap-4 p-6 text-white sm:p-8">
                   <div>
                     <p className="h2c-mono text-[9px] text-white/70">{project.category}</p>
                     <h3 className="h2c-display mt-2 text-3xl sm:text-4xl">{project.title}</h3>
+                    <p className="mt-2 max-w-[300px] text-xs leading-5 text-white/75">{project.description}</p>
                   </div>
                   <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-[#50DC7D] text-[#101211]"><ArrowUpRight size={19} /></span>
                 </div>
-                <span className="h2c-mono absolute left-6 top-6 z-[1] text-[10px] text-white/80">{project.index} / 04</span>
+                <span className="h2c-mono absolute left-6 top-6 z-[1] text-[10px] text-white/80">{project.index} </span>
               </Link>
             ))}
           </div>
-          <p className="mt-3 text-xs text-neutral-400">Temporary showcase imagery — final project visuals will be added from your assets.</p>
+          <p className="mt-3 text-xs text-neutral-400">Concept imagery and visual references. Project-specific sketches, models and renders can be added as each case study develops.</p>
         </div>
       </section>
 
-      {/* PARTNERS */}
+      {/* DESIGN PHILOSOPHY */}
       <section className="bg-[#101211] py-20 text-white sm:py-28">
         <div className="h2c-wrap">
           <div className="grid gap-10 lg:grid-cols-[.8fr_1.2fr] lg:items-end">
             <div>
-              <p className="h2c-kicker !text-white/55">Creative collaboration</p>
-              <h2 className="h2c-display mt-6 text-5xl leading-[.95] sm:text-7xl">Better together<span className="text-[#50DC7D]">.</span></h2>
+              <p className="h2c-kicker !text-white/55">The way we see design</p>
+              <h2 className="h2c-display mt-6 text-5xl leading-[.95] sm:text-7xl">Form follows purpose<span className="text-[#50DC7D]">.</span></h2>
             </div>
             <div>
               <p className="max-w-xl text-sm leading-7 text-white/60 sm:text-base">
-                For social media and marketing, we collaborate with creative partners
-                to bring strategy, content and execution together.
+                A product should do more than look good. It should make sense in the hand,
+                in its environment and in the life of the person using it. We bring curiosity
+                and intention to every design decision.
               </p>
               <div className="mt-8 grid gap-3 sm:grid-cols-2">
-                {["Hidden Ants Media", "F_Block_14"].map((partner, index) => (
-                  <div key={partner} className="flex min-h-[112px] items-center justify-between rounded-[18px] border border-white/15 bg-white/[.045] px-6 py-5 transition-colors hover:border-[#50DC7D]/60">
+                {["Human-centred thinking", "Clear design reasoning", "Attention to detail", "Ideas made tangible"].map((item, index) => (
+                  <div key={item} className="flex min-h-[112px] items-center justify-between rounded-[18px] border border-white/15 bg-white/[.045] px-6 py-5 transition-colors hover:border-[#50DC7D]/60">
                     <div>
-                      <p className="h2c-mono text-[9px] text-white/40">Creative partner 0{index + 1}</p>
-                      <p className="h2c-display mt-2 text-2xl sm:text-3xl">{partner}</p>
+                      <p className="h2c-mono text-[9px] text-white/40">Design principle 0{index + 1}</p>
+                      <p className="h2c-display mt-2 text-2xl sm:text-3xl">{item}</p>
                     </div>
-                    <ArrowUpRight className="text-[#50DC7D]" size={20} />
+                   
                   </div>
                 ))}
               </div>
@@ -490,8 +598,8 @@ const Home = () => {
           <div className="grid gap-10 lg:grid-cols-[.8fr_1.2fr]">
             <div>
               <p className="h2c-kicker">How we work</p>
-              <h2 className="h2c-display mt-6 text-5xl leading-[.95] sm:text-7xl">From first thought to final launch<span className="text-[#50DC7D]">.</span></h2>
-              <p className="mt-6 max-w-sm text-sm leading-7 text-neutral-500">A clear, collaborative process keeps good ideas moving and makes every decision count.</p>
+              <h2 className="h2c-display mt-6 text-5xl leading-[.95] sm:text-7xl">From first thought to clear direction<span className="text-[#50DC7D]">.</span></h2>
+              <p className="mt-6 max-w-sm text-sm leading-7 text-neutral-500">A focused process helps us challenge assumptions, explore options and make each design decision count.</p>
             </div>
             <div className="border-t border-neutral-200">
               {process.map((step) => (
@@ -511,26 +619,26 @@ const Home = () => {
         <div className="h2c-wrap">
           <div className="grid gap-5 lg:grid-cols-[1fr_.8fr]">
             <div className="rounded-[26px] bg-[#50DC7D] p-7 text-[#101211] sm:p-10 lg:p-12">
-              <p className="h2c-mono text-[10px]">Our reach</p>
-              <h2 className="h2c-display mt-6 max-w-2xl text-5xl leading-[.94] sm:text-7xl">Rooted here.<br />Ready to work anywhere.</h2>
-              <p className="mt-6 max-w-md text-sm leading-7 text-[#101211]/70">Working with businesses across Karnataka and Kerala, with a focus on thoughtful collaboration and meaningful outcomes.</p>
+              <p className="h2c-mono text-[10px]">Our design focus</p>
+              <h2 className="h2c-display mt-6 max-w-2xl text-5xl leading-[.94] sm:text-7xl">Curious by nature.<br />Open to ideas everywhere.</h2>
+              <p className="mt-6 max-w-md text-sm leading-7 text-[#101211]/70">Based in India and open to collaborating with founders, makers, manufacturers and teams wherever good ideas begin.</p>
               <div className="mt-10 grid grid-cols-2 gap-x-5">
                 {cities.map((city, index) => (
                   <div key={city} className="flex items-center gap-2 border-t border-[#101211]/20 py-4">
-                    <MapPin size={15} />
+                    <Asterisk size={15} />
                     <span className="text-sm font-semibold">{city}</span>
-                    <span className="ml-auto text-[10px] opacity-50">0{index + 1}</span>
+                   
                   </div>
                 ))}
               </div>
             </div>
             <div className="flex flex-col justify-between rounded-[26px] bg-white p-7 ring-1 ring-neutral-200 sm:p-10 lg:p-12">
               <div>
-                <p className="h2c-mono text-[10px] text-neutral-500">The #2Code approach</p>
-                <h3 className="h2c-display mt-6 text-4xl leading-[1] sm:text-5xl">Thoughtful by design. Practical by nature.</h3>
+                <p className="h2c-mono text-[10px] text-neutral-500">The Haris Design Studio approach</p>
+                <h3 className="h2c-display mt-6 text-4xl leading-[1] sm:text-5xl">Distinctive by design. Considered in every detail.</h3>
               </div>
               <div className="mt-12 space-y-4">
-                {["Design that has a reason", "Technology that solves real needs", "Creative work with consistency", "Partnership beyond the launch"].map((item) => (
+                {["Purpose before appearance", "Function shaped with clarity", "Details treated with care", "Collaboration through every stage"].map((item) => (
                   <div key={item} className="flex items-center gap-3 border-b border-neutral-200 pb-4 text-sm">
                     <span className="grid h-6 w-6 place-items-center rounded-full bg-[#50DC7D]/25"><Check size={13} /></span>
                     {item}
@@ -546,10 +654,10 @@ const Home = () => {
       <section className="bg-white py-24 sm:py-32">
         <div className="h2c-wrap grid gap-12 lg:grid-cols-[.8fr_1.2fr] lg:gap-20">
           <div>
-            <p className="h2c-kicker">A few useful details</p>
-            <h2 className="h2c-display mt-6 text-5xl leading-[.95] sm:text-7xl">Good to know<span className="text-[#50DC7D]">.</span></h2>
-            <p className="mt-6 max-w-sm text-sm leading-7 text-neutral-500">Have another question? Tell us what you’re planning and we’ll take it from there.</p>
-            <Link to="/contact" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold">Talk to our team <ArrowUpRight size={17} /></Link>
+            <p className="h2c-kicker">Questions before we begin</p>
+            <h2 className="h2c-display mt-6 text-5xl leading-[.95] sm:text-7xl">Let’s clarify<span className="text-[#50DC7D]">.</span></h2>
+            <p className="mt-6 max-w-sm text-sm leading-7 text-neutral-500">Have a different question or an early product idea? We would be glad to hear about it.</p>
+            <Link to="/contact" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold">Start a conversation <ArrowUpRight size={17} /></Link>
           </div>
           <div className="border-t border-neutral-300">
             {faqs.map((faq, index) => {
@@ -585,16 +693,16 @@ const Home = () => {
           <div className="pointer-events-none absolute -right-24 -top-32 h-[440px] w-[440px] rounded-full border border-[#101211]/10 sm:h-[600px] sm:w-[600px]" />
           <div className="pointer-events-none absolute -right-8 -top-16 h-[310px] w-[310px] rounded-full border border-[#101211]/10 sm:h-[450px] sm:w-[450px]" />
           <div className="relative z-[1]">
-            <p className="h2c-mono text-[10px]">Have something in mind?</p>
-            <h2 className="h2c-display mt-7 max-w-5xl text-[clamp(3.1rem,8.5vw,8.5rem)] leading-[.88]">Let’s make<br />something matter<span className="text-white">.</span></h2>
+            <p className="h2c-mono text-[10px]">Have a product idea?</p>
+            <h2 className="h2c-display mt-7 max-w-5xl text-[clamp(3.1rem,8.5vw,8.5rem)] leading-[.88]">Let’s shape<br />what’s next<span className="text-white">.</span></h2>
             <div className="mt-10 flex flex-wrap gap-3">
-              <ActionLink to="/contact">Start a conversation</ActionLink>
-              <ActionLink to="/about" light>Discover #2Code</ActionLink>
+              <ActionLink to="/contact">Discuss a project</ActionLink>
+              <ActionLink to="/about" light>Discover our approach</ActionLink>
             </div>
           </div>
           <div className="relative z-[1] mt-16 flex flex-wrap items-center justify-between gap-3 border-t border-[#101211]/20 pt-5 text-xs text-[#101211]/65">
-            <span>#2Code Studio · Digital, creative & technology</span>
-            <span>Shivamogga · Mangalore · Mysore · Kozhikode</span>
+            <span>Haris Design Studio · Industrial & product design</span>
+            <span>Based in India · Working across disciplines</span>
           </div>
         </div>
       </section>

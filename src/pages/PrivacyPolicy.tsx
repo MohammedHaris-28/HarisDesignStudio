@@ -12,10 +12,18 @@ import {
   UserCheck,
   FileText,
   CheckCircle2,
+  Lightbulb,
+  DraftingCompass,
+  Layers,
+  Eye,
+  Globe2,
+  BriefcaseBusiness,
+  ClipboardList,
 } from "lucide-react";
 
 const PrivacyPolicy: React.FC = () => {
-  const lastUpdated = "October 1, 2026";
+  const lastUpdated = "December 5, 2026";
+  const contactEmail = "mohammedharis2805@gmail.com";
 
   return (
     <main className="h2c-privacy min-h-screen overflow-hidden bg-[#F8F9FA] text-[#101211] antialiased selection:bg-[#50DC7D]/30">
@@ -27,6 +35,7 @@ const PrivacyPolicy: React.FC = () => {
         </div>
 
         <div className="relative mx-auto w-full max-w-[1480px] px-5 pb-16 pt-28 sm:px-8 sm:pb-20 sm:pt-32 lg:px-14 lg:pb-24 lg:pt-36 xl:px-20">
+
           <Link
             to="/"
             className="mb-12 inline-flex items-center gap-2 text-xs font-semibold text-neutral-500 transition-colors hover:text-[#26964B]"
@@ -37,23 +46,25 @@ const PrivacyPolicy: React.FC = () => {
 
           <div className="grid items-end gap-12 lg:grid-cols-12 lg:gap-10">
             <div className="lg:col-span-8">
+
               <div className="mb-7 inline-flex items-center gap-2.5 rounded-full border border-black/[0.08] bg-white px-4 py-2.5">
                 <span className="h-2 w-2 rounded-full bg-[#50DC7D]" />
                 <span className="font-mono text-[9px] font-medium uppercase tracking-[0.17em] text-neutral-600">
-                  Legal / Privacy
+                  Studio / Privacy
                 </span>
               </div>
 
               <h1 className="max-w-5xl font-display text-[clamp(3.2rem,7.5vw,7rem)] font-bold leading-[0.94] tracking-[-0.075em]">
                 Privacy
                 <br />
-                <span className="text-neutral-400">matters.</span>
+                <span className="text-neutral-400">by principle.</span>
               </h1>
 
               <p className="mt-7 max-w-2xl text-sm leading-7 text-neutral-600 sm:text-base sm:leading-8">
-                We respect your privacy. Here's how information is handled
-                when you interact with #2Code, contact our team, or use
-                our digital services.
+                Good collaboration begins with trust. We respect the
+                information you share with us and aim to handle it
+                responsibly throughout our conversations, design
+                enquiries and project engagements.
               </p>
 
               <p className="mt-6 font-mono text-[9px] uppercase tracking-[0.14em] text-neutral-400 sm:text-[10px]">
@@ -67,12 +78,12 @@ const PrivacyPolicy: React.FC = () => {
               </div>
 
               <p className="max-w-xs text-sm leading-7 text-neutral-500">
-                Clear information about the data you share, how it may
-                be used, and the choices available to you.
+                Clear information about what you share, why it may be
+                needed and how you can contact us about your data.
               </p>
 
               <a
-                href="mailto:hash2codeteam@gmail.com"
+                href={`mailto:${contactEmail}`}
                 className="mt-6 inline-flex items-center gap-2 text-xs font-semibold text-neutral-800 transition-colors hover:text-[#26964B]"
               >
                 Contact about privacy
@@ -83,10 +94,11 @@ const PrivacyPolicy: React.FC = () => {
 
           <div className="mt-14 flex flex-col gap-3 border-t border-black/[0.08] pt-5 sm:mt-20 sm:flex-row sm:items-center sm:justify-between">
             <span className="font-mono text-[9px] uppercase tracking-[0.16em] text-neutral-400">
-              #2Code Digital Studio
+              Haris Design Studio
             </span>
+
             <span className="font-mono text-[9px] uppercase tracking-[0.16em] text-neutral-400">
-              Privacy / Data / Transparency
+              Privacy / Trust / Transparency
             </span>
           </div>
         </div>
@@ -95,22 +107,23 @@ const PrivacyPolicy: React.FC = () => {
       {/* OVERVIEW */}
       <section className="border-b border-black/[0.08] bg-[#F8F9FA]">
         <div className="mx-auto grid w-full max-w-[1480px] grid-cols-1 px-5 sm:grid-cols-2 sm:px-8 lg:grid-cols-3 lg:px-14 xl:px-20">
+
           <OverviewItem
             icon={<ShieldCheck className="h-5 w-5" />}
-            title="Privacy focused"
-            description="We aim to collect only information reasonably needed to respond to enquiries and provide requested services."
+            title="Responsible handling"
+            description="We aim to collect information that is relevant to responding to enquiries and carrying out requested work."
           />
 
           <OverviewItem
             icon={<Lock className="h-5 w-5" />}
-            title="No sale of personal data"
-            description="We do not sell, rent, or trade personal information to third parties."
+            title="Respect for your information"
+            description="We do not sell, rent or trade personal information submitted directly to us."
           />
 
           <OverviewItem
             icon={<UserCheck className="h-5 w-5" />}
             title="Your choices"
-            description="You can contact us with questions or requests about information you have shared."
+            description="You can contact us with questions or requests about personal information you have shared."
             last
           />
         </div>
@@ -122,15 +135,17 @@ const PrivacyPolicy: React.FC = () => {
           {Array.from({ length: 6 }).map((_, index) => (
             <React.Fragment key={index}>
               <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-white/65">
-                Responsible data handling
+                Thoughtful collaboration
               </span>
               <span className="h-1.5 w-1.5 rounded-full bg-[#50DC7D]" />
+
               <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-white/65">
-                Transparency
+                Responsible information handling
               </span>
               <span className="h-1.5 w-1.5 rounded-full bg-[#50DC7D]" />
+
               <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-white/65">
-                Your privacy matters
+                Trust through transparency
               </span>
               <span className="h-1.5 w-1.5 rounded-full bg-[#50DC7D]" />
             </React.Fragment>
@@ -141,25 +156,28 @@ const PrivacyPolicy: React.FC = () => {
       {/* POLICY CONTENT */}
       <section className="bg-[#F8F9FA]">
         <div className="mx-auto w-full max-w-[1480px] px-5 py-16 sm:px-8 sm:py-20 lg:px-14 lg:py-28 xl:px-20">
+
           <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,0.72fr)_minmax(0,1.6fr)] lg:gap-16 xl:gap-24">
 
             {/* LEFT INFORMATION PANEL */}
             <aside className="lg:sticky lg:top-28">
+
               <p className="mb-4 flex items-center gap-2 font-mono text-[9px] font-medium uppercase tracking-[0.18em] text-neutral-500">
                 <span className="h-1.5 w-1.5 rounded-full bg-[#50DC7D]" />
                 Privacy information
               </p>
 
               <h2 className="max-w-lg font-display text-4xl font-bold leading-[1.04] tracking-[-0.065em] sm:text-5xl">
-                Your information.
+                Your ideas.
                 <span className="text-neutral-400">
-                  {" "}Handled responsibly.
+                  {" "}Your information.
                 </span>
               </h2>
 
               <p className="mt-5 max-w-md text-sm leading-7 text-neutral-500">
-                This page describes how #2Code handles information
-                shared through its website and related digital services.
+                This policy explains how Haris Design Studio handles information
+                shared through our website, project enquiries and
+                professional interactions.
               </p>
 
               <div className="mt-8 rounded-[22px] border border-black/[0.08] bg-white p-5 sm:p-6">
@@ -168,7 +186,7 @@ const PrivacyPolicy: React.FC = () => {
                 </div>
 
                 <p className="font-mono text-[9px] uppercase tracking-[0.15em] text-neutral-400">
-                  Need help?
+                  Need assistance?
                 </p>
 
                 <h3 className="mt-2 font-display text-lg font-bold tracking-[-0.04em]">
@@ -176,15 +194,15 @@ const PrivacyPolicy: React.FC = () => {
                 </h3>
 
                 <p className="mt-2 text-xs leading-6 text-neutral-500">
-                  Contact our team for privacy-related questions
-                  or requests.
+                  Reach out if you have a privacy-related question
+                  or request.
                 </p>
 
                 <a
-                  href="mailto:hash2codeteam@gmail.com"
+                  href={`mailto:${contactEmail}`}
                   className="mt-5 inline-flex max-w-full items-center gap-2 break-all text-xs font-semibold text-neutral-900 transition-colors hover:text-[#26964B]"
                 >
-                  hash2codeteam@gmail.com
+                  {contactEmail}
                   <ArrowUpRight className="h-3.5 w-3.5 shrink-0" />
                 </a>
               </div>
@@ -192,235 +210,378 @@ const PrivacyPolicy: React.FC = () => {
               <div className="mt-5 flex items-start gap-3 rounded-[18px] border border-black/[0.08] bg-white px-4 py-4">
                 <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#26964B]" />
                 <p className="text-xs leading-6 text-neutral-500">
-                  We aim to handle information responsibly and
-                  transparently.
+                  We encourage clear communication and responsible
+                  handling of information throughout our work.
                 </p>
               </div>
             </aside>
 
             {/* POLICY SECTIONS */}
             <div className="min-w-0 rounded-[26px] border border-black/[0.08] bg-white px-5 sm:px-8 lg:px-10">
+
               <PolicySection
                 number="01"
                 icon={<FileText className="h-5 w-5" />}
                 title="About this Privacy Policy"
               >
                 <p>
-                  This Privacy Policy explains how <strong>#2Code</strong>{" "}
-                  ("#2Code", "we", "us", or "our") handles information
-                  submitted through our website and related digital services.
+                  This Privacy Policy explains how <strong>Haris Design Studio</strong>
+                  ("Haris Design Studio", "we", "us" or "our") handles information
+                  submitted through our website and information shared
+                  with us during professional interactions.
                 </p>
+
                 <p>
-                  #2Code provides website development, application development,
-                  software solutions, product development, design, and related
-                  digital technology services.
+                  Haris Design Studio is an independent product design studio
+                  exploring ideas and developing thoughtful product
+                  concepts. Our areas of work include product concept
+                  development, industrial design, product identity,
+                  3D visualisation, packaging and product development
+                  planning.
+                </p>
+
+                <p>
+                  This policy applies to information shared through
+                  our website, email, project enquiries and other
+                  direct communications with the studio.
                 </p>
               </PolicySection>
 
               <PolicySection
                 number="02"
                 icon={<Database className="h-5 w-5" />}
-                title="Information We Collect"
+                title="Information We May Collect"
               >
                 <p>
-                  Our website is primarily intended to provide information
-                  about our business, services, projects, and contact options.
-                  When you voluntarily contact us or submit an enquiry, we may
-                  receive information such as:
+                  We may receive personal or professional information
+                  when you contact us, discuss a project, request a
+                  quotation or otherwise choose to communicate with us.
                 </p>
+
+                <p>This may include:</p>
 
                 <BulletList
                   items={[
-                    "Name",
-                    "Email address",
-                    "Phone number or WhatsApp number",
-                    "Business or organization name",
-                    "Project or service requirements",
-                    "Other information that you voluntarily provide in your message",
+                    "Your name and professional designation",
+                    "Email address and phone or WhatsApp number",
+                    "Company, brand or organisation name",
+                    "Project requirements and design briefs",
+                    "Product references, sketches, images or documents you share",
+                    "Budget, timelines and other project-related information",
+                    "Other information you voluntarily include in your communication",
                   ]}
                 />
 
                 <p>
-                  We do not intentionally collect sensitive personal
-                  information through this website unless it is voluntarily
-                  provided by you and reasonably necessary for the service
-                  requested.
+                  We may also receive basic technical information
+                  associated with website visits, depending on the
+                  tools and technologies enabled on the website.
+                </p>
+
+                <p>
+                  Please avoid sending sensitive personal information
+                  unless it is genuinely necessary for the purpose
+                  of your enquiry.
                 </p>
               </PolicySection>
 
               <PolicySection
                 number="03"
-                icon={<UserCheck className="h-5 w-5" />}
+                icon={<BriefcaseBusiness className="h-5 w-5" />}
                 title="How We Use Your Information"
               >
                 <p>
-                  Information provided to us may be used for legitimate
-                  business purposes, including:
+                  Information shared with Haris Design Studio may be used for
+                  reasonable business and project-related purposes,
+                  including:
                 </p>
 
                 <BulletList
                   items={[
                     "Responding to enquiries and consultation requests",
-                    "Understanding your project requirements",
-                    "Providing quotations and service information",
-                    "Communicating about ongoing or requested services",
-                    "Providing customer support",
-                    "Managing business and client communications",
-                    "Improving our website and services",
+                    "Understanding product ideas and design requirements",
+                    "Reviewing project briefs and reference material",
+                    "Preparing proposals, quotations and project discussions",
+                    "Communicating about project progress and deliverables",
+                    "Coordinating with clients and relevant project collaborators",
+                    "Providing support relating to our work",
+                    "Maintaining necessary business and project records",
                   ]}
                 />
 
                 <p>
-                  We do not use submitted contact information to send unrelated
-                  promotional communications without an appropriate basis or
-                  permission where required by applicable law.
+                  We do not intend to use your contact information
+                  for unrelated promotional communications without
+                  an appropriate basis or permission where required
+                  by applicable law.
                 </p>
               </PolicySection>
 
               <PolicySection
                 number="04"
+                icon={<Lightbulb className="h-5 w-5" />}
+                title="Project Ideas & Shared Materials"
+              >
+                <p>
+                  During project discussions, you may choose to share
+                  product ideas, sketches, design references, documents,
+                  images, specifications or other project materials.
+                </p>
+
+                <p>
+                  We use such materials to understand and discuss the
+                  relevant enquiry or project. Access should be limited
+                  to people who reasonably need the information for
+                  that purpose.
+                </p>
+
+                <p>
+                  You should only share materials that you are
+                  authorised to disclose. If a project requires
+                  additional confidentiality protections, those
+                  arrangements should be discussed and agreed
+                  separately in writing.
+                </p>
+
+                <p>
+                  This Privacy Policy does not itself constitute
+                  a non-disclosure agreement, intellectual property
+                  assignment or guarantee of confidentiality for
+                  every project discussion.
+                </p>
+              </PolicySection>
+
+              <PolicySection
+                number="05"
                 icon={<Lock className="h-5 w-5" />}
                 title="Data Protection & Security"
               >
                 <p>
-                  We take reasonable technical and organizational measures to
-                  protect information submitted through our website from
-                  unauthorized access, misuse, alteration, or disclosure.
+                  We aim to take reasonable precautions to protect
+                  information shared with us against unauthorised
+                  access, misuse, alteration or disclosure.
                 </p>
 
                 <p>
-                  However, no internet transmission or electronic storage
-                  system can be guaranteed to be completely secure. We therefore
-                  cannot guarantee absolute security of information transmitted
+                  Such precautions may include limiting access to
+                  relevant information, using appropriate account
+                  security measures and exercising care when sharing
+                  project materials.
+                </p>
+
+                <p>
+                  However, no method of electronic transmission,
+                  online communication or digital storage can be
+                  guaranteed to be completely secure. We cannot
+                  promise absolute security of information transmitted
                   over the internet.
                 </p>
               </PolicySection>
 
-              <PolicySection number="05" title="Sharing of Information">
+              <PolicySection
+                number="06"
+                icon={<UserCheck className="h-5 w-5" />}
+                title="Sharing of Information"
+              >
                 <p>
-                  We do not sell, rent, or trade your personal information
-                  to third parties.
+                  We do not sell, rent or trade personal information
+                  submitted directly to us.
                 </p>
 
                 <p>
-                  Information may be disclosed where reasonably necessary to:
+                  Information may be shared where reasonably necessary
+                  for purposes such as:
                 </p>
 
                 <BulletList
                   items={[
-                    "Provide a service you have requested",
-                    "Operate required technical infrastructure",
-                    "Comply with applicable laws or legal obligations",
-                    "Protect our rights, property, or security",
-                    "Prevent fraud, abuse, or unauthorized activity",
+                    "Responding to or carrying out a service you have requested",
+                    "Working with relevant project collaborators or specialists",
+                    "Using necessary email, hosting or communication infrastructure",
+                    "Complying with applicable legal requirements",
+                    "Protecting our rights, property, security or legitimate business interests",
+                    "Addressing fraud, abuse or unauthorised activity",
                   ]}
                 />
 
                 <p>
-                  Where third-party technology or infrastructure is required to
-                  operate a particular service, information handling may also be
-                  subject to that provider's privacy policy and terms.
+                  Where a third-party service is involved, its own
+                  terms and privacy practices may also apply. We
+                  encourage you to review the relevant provider's
+                  policies where appropriate.
                 </p>
               </PolicySection>
 
-              <PolicySection number="06" title="Cookies & Website Technologies">
+              <PolicySection
+                number="07"
+                icon={<Globe2 className="h-5 w-5" />}
+                title="Cookies & Website Technologies"
+              >
                 <p>
-                  Our website may use basic technical technologies such as
-                  cookies, local storage, analytics tools, or similar
-                  technologies where required for functionality, security,
-                  performance measurement, or improving the website experience.
+                  Our website may use cookies, local storage,
+                  analytics tools or similar technologies where
+                  enabled and necessary for website functionality,
+                  security, performance measurement or understanding
+                  general website usage.
                 </p>
 
                 <p>
-                  These technologies may collect technical information such as
-                  browser type, device type, approximate location, referring
-                  pages, and website usage information.
+                  Depending on the tools used, technical information
+                  may include browser type, device information,
+                  referring pages, approximate location and
+                  interactions with website pages.
+                </p>
+
+                <p>
+                  You may be able to manage or restrict cookies
+                  through your browser settings. Disabling certain
+                  technologies may affect some website functionality.
+                </p>
+
+                <p>
+                  The actual information collected depends on the
+                  website technologies and third-party tools enabled
+                  at the time of your visit.
                 </p>
               </PolicySection>
 
-              <PolicySection number="07" title="Third-Party Links">
+              <PolicySection
+                number="08"
+                icon={<Eye className="h-5 w-5" />}
+                title="Third-Party Links & Services"
+              >
                 <p>
-                  Our website may contain links to third-party websites,
-                  platforms, social media profiles, or external services.
+                  Our website, portfolio or communications may contain
+                  links to external websites, social media platforms,
+                  hosting services or other third-party services.
                 </p>
 
                 <p>
-                  #2Code is not responsible for the privacy practices, content,
-                  security, or policies of external websites. We recommend
-                  reviewing the privacy policy of any third-party service you
-                  choose to visit.
+                  These external platforms operate independently
+                  and may collect information according to their
+                  own privacy policies and terms.
+                </p>
+
+                <p>
+                  Haris Design Studio does not control the privacy practices,
+                  security or content of external websites. We
+                  recommend reviewing their policies before
+                  providing personal information.
                 </p>
               </PolicySection>
 
-              <PolicySection number="08" title="Data Retention">
+              <PolicySection
+                number="09"
+                icon={<ClipboardList className="h-5 w-5" />}
+                title="Data Retention"
+              >
                 <p>
-                  We retain information only for as long as reasonably
-                  necessary for the purpose for which it was collected,
-                  including business communication, service delivery,
-                  contractual requirements, legal obligations, and dispute
-                  resolution.
+                  We aim to retain information only for as long
+                  as reasonably necessary for the purpose for
+                  which it was collected.
                 </p>
 
                 <p>
-                  When information is no longer reasonably required, we may
-                  delete or securely dispose of it, subject to applicable legal
-                  or business record requirements.
+                  This may include retaining information for
+                  ongoing project communication, service delivery,
+                  business records, contractual requirements,
+                  legal obligations or the resolution of disputes.
+                </p>
+
+                <p>
+                  When information is no longer reasonably required,
+                  we may delete or securely dispose of it, subject
+                  to applicable legal and legitimate business
+                  record requirements.
                 </p>
               </PolicySection>
 
-              <PolicySection number="09" title="Your Privacy Rights">
+              <PolicySection
+                number="10"
+                icon={<UserCheck className="h-5 w-5" />}
+                title="Your Privacy Choices & Rights"
+              >
                 <p>
-                  Depending on applicable law, you may have rights relating to
-                  your personal information, including the ability to:
+                  Depending on applicable law, you may have rights
+                  relating to personal information that we hold
+                  about you.
                 </p>
+
+                <p>These may include the ability to:</p>
 
                 <BulletList
                   items={[
                     "Request information about personal data we hold about you",
-                    "Request correction of inaccurate information",
-                    "Request deletion of information where legally applicable",
+                    "Request correction of inaccurate or incomplete information",
+                    "Request deletion of personal information where legally applicable",
                     "Withdraw consent where processing is based on consent",
-                    "Ask questions about how your information is handled",
+                    "Raise questions or concerns about how information is handled",
                   ]}
                 />
 
                 <p>
-                  To make a privacy-related request, please contact us using
-                  the details provided below.
+                  To make a request, contact us using the email
+                  address provided in this policy. We may need
+                  to verify your identity before responding to
+                  certain requests.
+                </p>
+
+                <p>
+                  Requests will be considered and handled in
+                  accordance with applicable law.
                 </p>
               </PolicySection>
 
-              <PolicySection number="10" title="Children's Privacy">
+              <PolicySection
+                number="11"
+                title="Children's Privacy"
+              >
                 <p>
-                  Our website and services are intended for general business
-                  and professional use. We do not knowingly request or
-                  intentionally collect personal information from children for
-                  purposes unrelated to our services.
-                </p>
-              </PolicySection>
-
-              <PolicySection number="11" title="Changes to This Policy">
-                <p>
-                  We may update this Privacy Policy from time to time to
-                  reflect changes in our services, technology, legal
-                  requirements, or business practices.
+                  Our website and professional services are intended
+                  for general business, creative and professional
+                  interactions.
                 </p>
 
                 <p>
-                  Any updated version will be published on this page with a
-                  revised "Last updated" date.
+                  We do not knowingly seek personal information
+                  from children for purposes unrelated to our
+                  services. If you believe that a child has
+                  provided personal information to us, please
+                  contact us so that we can review the matter.
                 </p>
               </PolicySection>
 
               <PolicySection
                 number="12"
-                icon={<Mail className="h-5 w-5" />}
-                title="Contact Us"
+                title="Changes to This Policy"
               >
                 <p>
-                  If you have questions, concerns, or requests regarding this
-                  Privacy Policy or the handling of your information, please
-                  contact #2Code.
+                  We may revise this Privacy Policy from time to
+                  time to reflect changes in our studio, website,
+                  working practices, technology or applicable
+                  legal requirements.
+                </p>
+
+                <p>
+                  Any revised version will be published on this
+                  page with an updated "Last updated" date.
+                </p>
+
+                <p>
+                  We encourage visitors and clients to review
+                  this page periodically.
+                </p>
+              </PolicySection>
+
+              <PolicySection
+                number="13"
+                icon={<Mail className="h-5 w-5" />}
+                title="Contact Haris Design Studio"
+              >
+                <p>
+                  If you have questions, concerns or requests
+                  relating to this Privacy Policy or the handling
+                  of your information, you can contact our studio.
                 </p>
 
                 <div className="mt-5 flex items-start gap-4 rounded-[18px] border border-black/[0.08] bg-[#F8F9FA] p-4 sm:p-5">
@@ -434,14 +595,14 @@ const PrivacyPolicy: React.FC = () => {
                     </p>
 
                     <a
-                      href="mailto:hash2codeteam@gmail.com"
+                      href={`mailto:${contactEmail}`}
                       className="break-all text-sm font-semibold text-neutral-900 transition-colors hover:text-[#26964B] sm:text-base"
                     >
-                      hash2codeteam@gmail.com
+                      {contactEmail}
                     </a>
 
                     <p className="mt-2 text-xs text-neutral-500">
-                      #2Code — Digital Technology Studio
+                      Haris Design Studio — Independent Product Design Studio
                     </p>
                   </div>
                 </div>
@@ -452,9 +613,11 @@ const PrivacyPolicy: React.FC = () => {
           {/* DISCLAIMER */}
           <div className="mt-10 border-t border-black/[0.08] pt-6">
             <p className="max-w-4xl text-xs leading-6 text-neutral-400 sm:text-sm">
-              This Privacy Policy is provided for general informational
-              purposes and should be reviewed and adapted to your specific
-              business operations and applicable legal requirements.
+              This Privacy Policy is intended to explain our general
+              approach to information handling. It is not a substitute
+              for legal advice. Its contents should be reviewed and
+              adapted to reflect your actual business operations,
+              website technologies and applicable legal requirements.
             </p>
           </div>
         </div>
@@ -463,7 +626,9 @@ const PrivacyPolicy: React.FC = () => {
       {/* CTA */}
       <section className="bg-white">
         <div className="mx-auto max-w-[1480px] px-5 py-16 sm:px-8 sm:py-20 lg:px-14 lg:py-24 xl:px-20">
+
           <div className="relative overflow-hidden rounded-[28px] bg-[#101211]">
+
             <div className="pointer-events-none absolute -right-20 -top-32 h-[420px] w-[420px] rounded-full border border-white/[0.07]" />
             <div className="pointer-events-none absolute -right-8 -top-20 h-[300px] w-[300px] rounded-full border border-white/[0.07]" />
             <div className="pointer-events-none absolute -right-20 -top-10 h-[180px] w-[180px] rounded-full bg-[#50DC7D]/10 blur-[70px]" />
@@ -471,29 +636,31 @@ const PrivacyPolicy: React.FC = () => {
             <div className="absolute inset-y-0 left-0 w-1 bg-[#50DC7D]" />
 
             <div className="relative grid gap-8 px-6 py-10 sm:px-10 sm:py-12 md:grid-cols-12 md:items-end md:px-12 md:py-16 lg:px-16">
+
               <div className="md:col-span-8">
                 <p className="mb-5 flex items-center gap-2 font-mono text-[9px] uppercase tracking-[0.18em] text-[#50DC7D]">
                   <span className="h-1.5 w-1.5 rounded-full bg-[#50DC7D]" />
-                  Questions about privacy?
+                  We're listening
                 </p>
 
                 <h2 className="max-w-3xl font-display text-4xl font-bold leading-[1.04] tracking-[-0.065em] text-white sm:text-5xl lg:text-6xl">
-                  We're happy to
-                  <span className="text-neutral-500"> hear from you.</span>
+                  Questions deserve
+                  <span className="text-neutral-500"> clear answers.</span>
                 </h2>
 
                 <p className="mt-6 max-w-xl text-sm leading-7 text-neutral-400 sm:text-base sm:leading-8">
-                  If you have a question about how your information is
-                  handled, reach out to our team.
+                  If you have a question about your information
+                  or how we handle it, feel free to get in touch.
                 </p>
               </div>
 
               <div className="md:col-span-4 md:flex md:justify-end">
                 <a
-                  href="mailto:hash2codeteam@gmail.com"
+                  href={`mailto:${contactEmail}`}
                   className="group inline-flex min-h-14 w-full items-center justify-center gap-3 rounded-full bg-[#50DC7D] px-6 py-4 text-sm font-bold text-[#101211] transition-all duration-300 hover:bg-white sm:w-auto"
                 >
-                  Contact our team
+                  Contact our studio
+
                   <span className="flex h-7 w-7 items-center justify-center rounded-full bg-[#101211] text-white transition-transform duration-300 group-hover:translate-x-1">
                     <ArrowUpRight className="h-4 w-4" />
                   </span>
@@ -503,7 +670,7 @@ const PrivacyPolicy: React.FC = () => {
 
             <div className="relative flex flex-col gap-3 border-t border-white/10 px-6 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-12 lg:px-16">
               <span className="font-mono text-[9px] uppercase tracking-[0.15em] text-neutral-500">
-                #2Code Digital Studio
+                Haris Design Studio
               </span>
 
               <Link
@@ -521,17 +688,20 @@ const PrivacyPolicy: React.FC = () => {
       {/* FOOTER */}
       <footer className="border-t border-black/[0.08] bg-[#F8F9FA]">
         <div className="mx-auto flex w-full max-w-[1480px] flex-col gap-4 px-5 py-7 sm:flex-row sm:items-center sm:justify-between sm:px-8 lg:px-14 xl:px-20">
+
           <p className="text-xs text-neutral-400">
-            © {new Date().getFullYear()} #2Code. All rights reserved.
+            © {new Date().getFullYear()} Haris Design Studio. All rights reserved.
           </p>
 
-          <Link
-            to="/"
-            className="inline-flex items-center gap-2 text-xs font-semibold text-neutral-500 transition-colors hover:text-neutral-950"
-          >
-            Return to #2Code
-            <ArrowUpRight className="h-3.5 w-3.5" />
-          </Link>
+          <div className="flex flex-wrap items-center gap-5">
+            <Link
+              to="/"
+              className="inline-flex items-center gap-2 text-xs font-semibold text-neutral-500 transition-colors hover:text-neutral-950"
+            >
+              Return to Haris Design Studio
+              <ArrowUpRight className="h-3.5 w-3.5" />
+            </Link>
+          </div>
         </div>
       </footer>
 
@@ -542,7 +712,7 @@ const PrivacyPolicy: React.FC = () => {
         }
 
         .h2c-privacy .font-display {
-          font-family: "Sora", sans-serif;, "Inter", sans-serif;
+          font-family: "Sora", "Inter", sans-serif;
         }
 
         .h2c-privacy .font-mono {
@@ -597,9 +767,7 @@ const OverviewItem = ({
 }: OverviewItemProps) => (
   <div
     className={`flex items-start gap-4 border-b border-black/[0.08] py-6 sm:pr-5 lg:my-5 lg:border-b-0 lg:py-2 ${
-      last
-        ? "lg:pl-6"
-        : "lg:border-r lg:pr-6"
+      last ? "lg:pl-6" : "lg:border-r lg:pr-6"
     }`}
   >
     <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-black/[0.08] bg-white text-neutral-700">
@@ -634,6 +802,7 @@ const PolicySection = ({
   children,
 }: PolicySectionProps) => (
   <section className="border-b border-black/[0.08] py-8 last:border-b-0 sm:py-9">
+
     <div className="mb-5 flex items-start gap-4">
       <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border border-black/[0.08] bg-[#F8F9FA] text-neutral-700">
         {icon ?? (
@@ -665,10 +834,7 @@ const PolicySection = ({
 const BulletList = ({ items }: { items: string[] }) => (
   <ul className="my-4 space-y-3">
     {items.map((item) => (
-      <li
-        key={item}
-        className="flex items-start gap-3"
-      >
+      <li key={item} className="flex items-start gap-3">
         <span className="mt-[11px] h-1.5 w-1.5 shrink-0 rounded-full bg-[#50DC7D]" />
         <span>{item}</span>
       </li>

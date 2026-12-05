@@ -22,6 +22,10 @@ import {
   DraftingCompass,
   Lightbulb,
   CheckCircle2,
+  PackageCheck,
+  Search,
+  FlaskConical,
+  Printer,
 } from "lucide-react";
 import { Link } from "react-router-dom";
 
@@ -31,211 +35,177 @@ import hiddenAntsLogo from "../assets/hiddenants.png";
 const services = [
   {
     number: "01",
-    category: "Digital presence",
-    title: "Website Development",
+    category: "Product thinking",
+    title: "Product Concept Development",
     description:
-      "Distinctive websites, landing pages and web applications designed to move businesses forward.",
-    icon: Monitor,
+      "Transforming early ideas into considered product concepts through research, exploration and purposeful design thinking.",
+    icon: Lightbulb,
     image:
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=85",
-    imageAlt: "Website analytics and digital workspace",
-    tags: ["Business websites", "Web applications"],
+      "https://images.unsplash.com/photo- design-concept?auto=format&fit=crop&w=1000&q=85",
+    imageAlt: "Early-stage product concept development",
+    tags: ["Idea exploration", "Concept development"],
   },
   {
     number: "02",
-    category: "Brand growth",
-    title: "Social Media Marketing & Management",
+    category: "Form & function",
+    title: "Industrial Design",
     description:
-      "A considered social presence, consistent content and campaigns that build real connection.",
-    icon: TrendingUp,
+      "Exploring form, function, proportions and user interaction to create thoughtful physical product concepts.",
+    icon: DraftingCompass,
     image:
-      "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=1000&q=85",
-    imageAlt: "Social media content and creative production",
-    tags: ["Social strategy", "Content management"],
+      "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=85",
+    imageAlt: "Industrial design and product development workspace",
+    tags: ["Form exploration", "User interaction"],
   },
   {
     number: "03",
-    category: "Visual storytelling",
-    title: "Video Editing",
+    category: "Product identity",
+    title: "Product & Brand Identity",
     description:
-      "Reels, campaign films and brand stories edited with rhythm, clarity and purpose.",
-    icon: Video,
+      "Developing a distinctive visual language for products through materials, colours, finishes and design details.",
+    icon: Palette,
     image:
-      "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1000&q=85",
-    imageAlt: "Professional video editing workspace",
-    tags: ["Reels", "Brand films"],
+      "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=1000&q=85",
+    imageAlt: "Thoughtfully designed consumer product",
+    tags: ["Visual language", "Material direction"],
   },
   {
     number: "04",
-    category: "Visual identity",
-    title: "Graphic Designing",
+    category: "Design visualisation",
+    title: "3D Visualisation & Rendering",
     description:
-      "Visual identities and creative assets that make every brand touchpoint feel intentional.",
-    icon: Palette,
+      "Communicating product ideas through detailed visualisations that help bring concepts closer to reality.",
+    icon: Box,
     image:
-      "https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=1000&q=85",
-    imageAlt: "Graphic design and visual identity work",
-    tags: ["Brand identity", "Creative assets"],
+      "https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?auto=format&fit=crop&w=1000&q=85",
+    imageAlt: "3D product visualisation and rendering",
+    tags: ["Product rendering", "Design presentation"],
   },
   {
     number: "05",
-    category: "Mobile experiences",
-    title: "Mobile App Development",
+    category: "Product experience",
+    title: "Packaging & Presentation Design",
     description:
-      "Useful, intuitive mobile experiences built around the people who use them.",
-    icon: Smartphone,
+      "Creating packaging concepts and presentation systems that complement the product and communicate its character.",
+    icon: Layers,
     image:
-      "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1000&q=85",
-    imageAlt: "Mobile application interface design",
-    tags: ["Mobile apps", "User experience"],
+      "https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=1000&q=85",
+    imageAlt: "Premium product packaging design",
+    tags: ["Packaging concepts", "Product presentation"],
   },
   {
     number: "06",
-    category: "Business systems",
-    title: "Custom Software & Automation",
+    category: "Development direction",
+    title: "Product Development Planning",
     description:
-      "Purpose-built systems and smarter workflows that reduce friction and save time.",
+      "Organising design concepts into clear development directions, with visual references and documentation for further technical evaluation.",
     icon: Workflow,
     image:
-      "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1000&q=85",
-    imageAlt: "Technology infrastructure and software systems",
-    tags: ["Custom software", "Automation"],
+      "https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1000&q=85",
+    imageAlt: "Product development and technical planning",
+    tags: ["Design documentation", "Prototyping direction"],
+  },
+];
+
+
+const values = [
+  {
+    number: "01",
+    icon: Target,
+    title: "Purpose before appearance",
+    description:
+      "We begin by understanding the problem, the intended user and the purpose behind a product. Every design decision should have a reason.",
   },
   {
-    number: "07",
-    category: "Product development",
-    title: "Digital Product Engineering",
+    number: "02",
+    icon: Lightbulb,
+    title: "Curiosity drives innovation",
     description:
-      "From an early idea to a reliable digital product, we bring the pieces together.",
-    icon: Code2,
-    image:
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=85",
-    imageAlt: "Digital product engineering and electronics",
-    tags: ["Product strategy", "Engineering"],
+      "We question familiar approaches, explore new possibilities and look for meaningful ways to make everyday products better.",
+  },
+  {
+    number: "03",
+    icon: ShieldCheck,
+    title: "Thoughtful by design",
+    description:
+      "We value usability, simplicity, material choices and attention to detail, creating concepts that balance visual appeal with practical thinking.",
+  },
+  {
+    number: "04",
+    icon: Users,
+    title: "Collaboration over boundaries",
+    description:
+      "We believe meaningful products emerge through open thinking and shared expertise, working alongside clients and specialists to move ideas forward.",
+  },
+];
+const phases = [
+  {
+    step: "01",
+    label: "Discover",
+    title: "Research & understanding",
+    description:
+      "We explore the idea, its intended users, the problem it addresses and the practical considerations that shape its direction.",
+    icon: Search,
+  },
+  {
+    step: "02",
+    label: "Explore",
+    title: "Concept & design exploration",
+    description:
+      "We investigate different possibilities through sketches, form studies, visual references and creative iterations to find a meaningful direction.",
+    icon: Lightbulb,
+  },
+  {
+    step: "03",
+    label: "Develop",
+    title: "Design refinement & visualisation",
+    description:
+      "We refine the selected concept through proportions, details, materials, colours and visualisations, bringing greater clarity to the proposed product.",
+    icon: DraftingCompass,
+  },
+  {
+    step: "04",
+    label: "Prepare",
+    title: "Documentation & next steps",
+    description:
+      "We organise the design direction, visual documentation and relevant specifications to support technical evaluation, prototyping and further development.",
+    icon: PackageCheck,
   },
 ];
 
 const upcomingServices = [
   {
     number: "01",
-    title: "Industrial Designing",
+    title: "3D Printing & Rapid Prototyping",
     description:
-      "Thoughtful design that connects functionality, usability and manufacturing possibilities.",
-    icon: DraftingCompass,
+      "Exploring physical forms through 3D-printed models and rapid prototypes to evaluate proportions, fit and design possibilities.",
+    icon: Printer,
   },
   {
     number: "02",
-    title: "3D Design & Modelling",
+    title: "Functional Prototyping",
     description:
-      "Turning concepts into detailed three-dimensional models and visual prototypes.",
+      "Moving beyond visual concepts to explore working prototypes that help assess usability, mechanisms and practical functionality.",
     icon: Box,
   },
   {
     number: "03",
-    title: "Product Design & Development",
+    title: "Product Testing & Evaluation",
     description:
-      "Exploring, designing and developing physical products from concept to reality.",
-    icon: Lightbulb,
+      "Building a pathway towards structured product evaluation, with testing facilities and specialist collaboration to assess performance, usability and design improvements.",
+    icon: FlaskConical,
   },
 ];
-
-const values = [
-  {
-    number: "01",
-    icon: Target,
-    title: "Purpose before code",
-    description:
-      "We start by understanding the problem, the people using the product, and the business outcome that matters.",
-  },
-  {
-    number: "02",
-    icon: TrendingUp,
-    title: "Built for growth",
-    description:
-      "We create practical solutions that can evolve with your business instead of becoming another limitation.",
-  },
-  {
-    number: "03",
-    icon: ShieldCheck,
-    title: "Quality by design",
-    description:
-      "We prioritize thoughtful implementation, responsive experiences and dependable foundations.",
-  },
-  {
-    number: "04",
-    icon: Users,
-    title: "Better together",
-    description:
-      "Different skills, shared goals and clear communication help us turn ideas into stronger outcomes.",
-  },
-];
-
-const phases = [
-  {
-    step: "01",
-    label: "Understand",
-    title: "Discovery & direction",
-    description:
-      "We discuss your goals, audience, requirements and constraints to define a clear project direction.",
-    icon: Target,
-  },
-  {
-    step: "02",
-    label: "Design",
-    title: "Structure & experience",
-    description:
-      "We shape the concept, visual direction and experience around the needs of your audience.",
-    icon: Layers,
-  },
-  {
-    step: "03",
-    label: "Create",
-    title: "Development & execution",
-    description:
-      "Our creative and technical team brings the agreed direction to life through focused execution.",
-    icon: Code2,
-  },
-  {
-    step: "04",
-    label: "Deliver",
-    title: "Refinement & launch",
-    description:
-      "We review the result, refine the details and prepare the finished work for delivery.",
-    icon: Zap,
-  },
-];
-
 const teamCapabilities = [
-  { name: "Graphic designers", icon: Palette },
-  { name: "Video editors", icon: Video },
-  { name: "Web developers", icon: Monitor },
-  { name: "Software developers", icon: Code2 },
-  { name: "App developers", icon: Smartphone },
-  { name: "Social media managers", icon: TrendingUp },
+  { name: "Product concept designers", icon: Lightbulb },
+  { name: "Industrial design thinkers", icon: DraftingCompass },
+  { name: "3D visualisation specialists", icon: Box },
+  { name: "Product identity designers", icon: Palette },
+  { name: "Packaging designers", icon: Layers },
+  { name: "Technical development collaborators", icon: Workflow },
 ];
 
-const locations = ["Shivamogga", "Mangalore", "Mysore", "Kozhikode"];
 
-const partners = [
-  {
-    name: "F_Block_14",
-    role: "Creative & media partner",
-    description:
-      "Working together on social media, creative campaigns and video production.",
-    logo: f14Logo,
-    instagram:
-      "https://www.instagram.com/f_block_14/",
-  },
-  {
-    name: "Hidden Ants Media",
-    role: "Media & production partner",
-    description:
-      "Collaborating on social media projects, video editing and visual storytelling.",
-    logo: hiddenAntsLogo,
-    instagram:
-      "https://www.instagram.com/hidden_ants_media/",
-  },
-];
 
 const About = () => {
   return (
@@ -243,231 +213,242 @@ const About = () => {
 
       {/* HERO */}
       <section className="relative bg-white pb-12 pt-32 sm:pb-16 sm:pt-36 lg:pt-40">
-        <div className="mx-auto max-w-[1600px] px-4 sm:px-7 lg:px-12 xl:px-16 2xl:px-20">
+  <div className="mx-auto max-w-[1600px] px-4 sm:px-7 lg:px-12 xl:px-16 2xl:px-20">
 
-          <div className="mb-7 flex items-center gap-2 font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-neutral-400">
-            <span className="h-1.5 w-1.5 rounded-full bg-[#50DC7D]" />
-            About #2CODE Studio
+    <div className="mb-7 flex items-center gap-2 font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-neutral-400">
+      <span className="h-1.5 w-1.5 rounded-full bg-[#50DC7D]" />
+      About Haris Design Studio
+    </div>
+
+    <div className="grid items-end gap-10 lg:grid-cols-[1.25fr_.75fr] lg:gap-16">
+      <div>
+        <h1 className="max-w-5xl text-[clamp(3rem,7.2vw,7rem)] font-bold leading-[0.96] tracking-[-0.075em]">
+          Rethinking
+          <br />
+          the{" "}
+          <span className="text-neutral-400">everyday</span>
+          <br />
+          through design<span className="text-[#50DC7D]">.</span>
+        </h1>
+      </div>
+
+      <div className="max-w-lg pb-1 lg:pb-3">
+        <p className="text-base leading-8 text-neutral-600 sm:text-lg">
+          We are Haris Design Studio — an independent product design studio
+          exploring ideas and shaping thoughtful concepts for
+          the products of tomorrow.
+        </p>
+
+        <p className="mt-4 text-sm leading-7 text-neutral-500">
+          From initial exploration to refined design direction,
+          we bring together creativity, functionality and
+          purposeful thinking to imagine better products.
+        </p>
+
+        <Link
+          to="/contact"
+          className="group mt-7 inline-flex min-h-12 items-center gap-4 rounded-full bg-[#101211] px-6 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#50DC7D] hover:text-[#101211]"
+        >
+          Discuss a project
+          <ArrowUpRight
+            size={17}
+            className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+          />
+        </Link>
+      </div>
+    </div>
+
+    {/* HERO IMAGE */}
+    <div className="relative mt-12 overflow-hidden rounded-[28px] sm:mt-16 lg:rounded-[36px]">
+      <img
+        src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=2200&q=90"
+        alt="Product design exploration and creative development workspace"
+        className="h-[300px] w-full object-cover sm:h-[420px] lg:h-[540px]"
+      />
+
+      <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/10 to-transparent" />
+
+      <div className="absolute bottom-0 left-0 right-0 flex flex-col justify-between gap-6 p-5 text-white sm:flex-row sm:items-end sm:p-8 lg:p-10">
+        <div className="max-w-xl">
+          <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#50DC7D]">
+            Concept. Craft. Purpose.
+          </span>
+          <h2 className="mt-3 text-2xl font-semibold tracking-tight sm:text-4xl">
+            Beyond how things look.
+            <br />
+            Into how they work.
+          </h2>
+        </div>
+
+        <div className="grid grid-cols-2 gap-8 sm:gap-10">
+          <div>
+            <p className="text-3xl font-bold tracking-tight sm:text-4xl">
+              01
+            </p>
+            <p className="mt-1 text-[10px] uppercase tracking-[0.15em] text-white/70">
+              Design-led thinking
+            </p>
           </div>
-
-          <div className="grid items-end gap-10 lg:grid-cols-[1.25fr_.75fr] lg:gap-16">
-            <div>
-              <h1 className="max-w-5xl text-[clamp(3rem,7.2vw,7rem)] font-bold leading-[0.96] tracking-[-0.075em]">
-                We turn ideas
-                <br />
-                into{" "}
-                <span className="text-neutral-400">creative</span>
-                <br />
-                outcomes<span className="text-[#50DC7D]">.</span>
-              </h1>
-            </div>
-
-            <div className="max-w-lg pb-1 lg:pb-3">
-              <p className="text-base leading-8 text-neutral-600 sm:text-lg">
-                We are #2CODE — a creative and technology studio bringing
-                design, development and digital thinking together to help
-                businesses move forward.
-              </p>
-
-              <p className="mt-4 text-sm leading-7 text-neutral-500">
-                We don't just work on projects. We collaborate, experiment
-                and turn possibilities into meaningful results.
-              </p>
-
-              <Link
-                to="/contact"
-                className="group mt-7 inline-flex min-h-12 items-center gap-4 rounded-full bg-[#101211] px-6 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#50DC7D] hover:text-[#101211]"
-              >
-                Let's work together
-                <ArrowUpRight
-                  size={17}
-                  className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                />
-              </Link>
-            </div>
-          </div>
-
-          {/* HERO IMAGE */}
-          <div className="relative mt-12 overflow-hidden rounded-[28px] sm:mt-16 lg:rounded-[36px]">
-            <img
-              src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=2200&q=90"
-              alt="Creative team collaborating on ideas and projects"
-              className="h-[300px] w-full object-cover sm:h-[420px] lg:h-[540px]"
-            />
-
-            <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/10 to-transparent" />
-
-            <div className="absolute bottom-0 left-0 right-0 flex flex-col justify-between gap-6 p-5 text-white sm:flex-row sm:items-end sm:p-8 lg:p-10">
-              <div className="max-w-xl">
-                <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#50DC7D]">
-                  Creative thinking. Technical execution.
-                </span>
-                <h2 className="mt-3 text-2xl font-semibold tracking-tight sm:text-4xl">
-                  Different skills.
-                  <br />
-                  One creative direction.
-                </h2>
-              </div>
-
-              <div className="flex gap-8 sm:gap-10">
-                <div>
-                  <p className="text-3xl font-bold tracking-tight sm:text-4xl">
-                    50<span className="text-[#50DC7D]">+</span>
-                  </p>
-                  <p className="mt-1 text-[10px] uppercase tracking-[0.15em] text-white/70">
-                    Clients served
-                  </p>
-                </div>
-                <div>
-                  <p className="text-3xl font-bold tracking-tight sm:text-4xl">
-                    04
-                  </p>
-                  <p className="mt-1 text-[10px] uppercase tracking-[0.15em] text-white/70">
-                    Cities reached
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* HERO VALUES */}
-          <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-neutral-200 pt-6">
-            <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-neutral-400">
-              What defines us
-            </span>
-            {["Clarity", "Creativity", "Craft", "Collaboration", "Progress"].map(
-              (item) => (
-                <span
-                  key={item}
-                  className="flex items-center gap-2 text-xs font-medium text-neutral-700"
-                >
-                  <span className="h-1.5 w-1.5 rounded-full bg-[#50DC7D]" />
-                  {item}
-                </span>
-              ),
-            )}
+          <div>
+            <p className="text-3xl font-bold tracking-tight sm:text-4xl">
+              360°
+            </p>
+            <p className="mt-1 text-[10px] uppercase tracking-[0.15em] text-white/70">
+              Product perspective
+            </p>
           </div>
         </div>
-      </section>
+      </div>
+    </div>
+
+    {/* HERO VALUES */}
+    <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-neutral-200 pt-6">
+      <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-neutral-400">
+        What defines us
+      </span>
+      {[
+        "Purpose",
+        "Curiosity",
+        "Functionality",
+        "Craft",
+        "Innovation",
+      ].map((item) => (
+        <span
+          key={item}
+          className="flex items-center gap-2 text-xs font-medium text-neutral-700"
+        >
+          <span className="h-1.5 w-1.5 rounded-full bg-[#50DC7D]" />
+          {item}
+        </span>
+      ))}
+    </div>
+  </div>
+</section>
 
       {/* OUR STORY */}
-      <section className="bg-[#F8F9FA] py-20 sm:py-24 lg:py-28">
-        <div className="mx-auto grid max-w-[1600px] gap-12 px-4 sm:px-7 md:grid-cols-12 lg:gap-16 lg:px-12 xl:px-16 2xl:px-20">
+     <section className="bg-[#F8F9FA] py-20 sm:py-24 lg:py-28">
+  <div className="mx-auto grid max-w-[1600px] gap-12 px-4 sm:px-7 md:grid-cols-12 lg:gap-16 lg:px-12 xl:px-16 2xl:px-20">
 
-          <div className="md:col-span-5">
-            <div className="mb-5 flex items-center gap-2 font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-neutral-400">
-              <span className="h-1.5 w-1.5 rounded-full bg-[#50DC7D]" />
-              01 / Our story
-            </div>
+    <div className="md:col-span-5">
+      <div className="mb-5 flex items-center gap-2 font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-neutral-400">
+        <span className="h-1.5 w-1.5 rounded-full bg-[#50DC7D]" />
+        01 / Our story
+      </div>
 
-            <h2 className="max-w-xl text-4xl font-bold leading-[1.05] tracking-[-0.065em] sm:text-5xl lg:text-6xl">
-              More than
-              <span className="block text-neutral-400">just a studio.</span>
-            </h2>
+      <h2 className="max-w-xl text-4xl font-bold leading-[1.05] tracking-[-0.065em] sm:text-5xl lg:text-6xl">
+        Beyond the
+        <span className="block text-neutral-400">ordinary object.</span>
+      </h2>
 
-            <p className="mt-6 max-w-md text-sm leading-7 text-neutral-500">
-              A space where creative minds and technical skills come
-              together to solve problems and build things that matter.
-            </p>
+      <p className="mt-6 max-w-md text-sm leading-7 text-neutral-500">
+        An independent product design studio exploring ideas, challenging
+        conventions and creating thoughtful directions for the products
+        of tomorrow.
+      </p>
 
-            <div className="mt-8 flex max-w-md items-center gap-4 rounded-[20px] border border-neutral-200 bg-white p-5">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#50DC7D]/15 text-[#101211]">
-                <Cpu size={22} strokeWidth={1.7} />
-              </div>
-              <div>
-                <p className="font-mono text-[9px] uppercase tracking-[0.15em] text-neutral-400">
-                  Our philosophy
-                </p>
-                <p className="mt-1 text-sm font-semibold">
-                  Ideas deserve thoughtful execution.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div className="md:col-span-7 md:border-l md:border-neutral-200 md:pl-10 lg:pl-14">
-            <p className="text-xl font-medium leading-9 tracking-[-0.025em] text-neutral-900 sm:text-2xl sm:leading-10">
-              #2CODE brings together creativity, technology and people to
-              transform business requirements and ambitious ideas into
-              meaningful outcomes.
-            </p>
-
-            <div className="mt-7 grid gap-6 sm:grid-cols-2">
-              <p className="text-sm leading-7 text-neutral-600">
-                Our work spans websites, applications, software, branding,
-                social media and visual content. We approach every project
-                with curiosity, understand its purpose and build a direction
-                that makes sense.
-              </p>
-
-              <p className="text-sm leading-7 text-neutral-600">
-                We believe great outcomes come from combining different
-                perspectives. That's why our creative and technical
-                capabilities work together instead of operating in separate
-                silos.
-              </p>
-            </div>
-
-            <div className="mt-9 flex flex-wrap gap-2">
-              {[
-                "Creative thinking",
-                "Digital development",
-                "Visual storytelling",
-                "Business solutions",
-                "Product engineering",
-              ].map((tag) => (
-                <span
-                  key={tag}
-                  className="rounded-full border border-neutral-200 bg-white px-4 py-2 font-mono text-[9px] uppercase tracking-wide text-neutral-500"
-                >
-                  {tag}
-                </span>
-              ))}
-            </div>
-          </div>
+      <div className="mt-8 flex max-w-md items-center gap-4 rounded-[20px] border border-neutral-200 bg-white p-5">
+        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#50DC7D]/15 text-[#101211]">
+          <Lightbulb size={22} strokeWidth={1.7} />
         </div>
-      </section>
+        <div>
+          <p className="font-mono text-[9px] uppercase tracking-[0.15em] text-neutral-400">
+            Our philosophy
+          </p>
+          <p className="mt-1 text-sm font-semibold">
+            Good design begins with a better question.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div className="md:col-span-7 md:border-l md:border-neutral-200 md:pl-10 lg:pl-14">
+      <p className="text-xl font-medium leading-9 tracking-[-0.025em] text-neutral-900 sm:text-2xl sm:leading-10">
+        Haris Design Studio is an independent product design studio driven by the
+        belief that everyday objects can be more thoughtful, functional
+        and meaningful. We bring ideas into focus through design thinking,
+        creative exploration and a considered approach to product development.
+      </p>
+
+      <div className="mt-7 grid gap-6 sm:grid-cols-2">
+        <p className="text-sm leading-7 text-neutral-600">
+          Our work explores product concepts, industrial design,
+          product identity, 3D visualisation and packaging. We look
+          beyond surface aesthetics to consider how a product works,
+          feels, communicates and fits into everyday life.
+        </p>
+
+        <p className="text-sm leading-7 text-neutral-600">
+          We value curiosity, practical thinking and collaboration.
+          By bringing together different perspectives and working
+          with specialist expertise when needed, we aim to move
+          promising ideas towards clearer, more considered outcomes.
+        </p>
+      </div>
+
+      <div className="mt-9 flex flex-wrap gap-2">
+        {[
+          "Product thinking",
+          "Industrial design",
+          "Concept development",
+          "3D visualisation",
+          "Product identity",
+          "Design exploration",
+        ].map((tag) => (
+          <span
+            key={tag}
+            className="rounded-full border border-neutral-200 bg-white px-4 py-2 font-mono text-[9px] uppercase tracking-wide text-neutral-500"
+          >
+            {tag}
+          </span>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>
 
       {/* OUR IMPACT */}
       <section className="bg-white py-16 sm:py-20">
-        <div className="mx-auto max-w-[1600px] px-4 sm:px-7 lg:px-12 xl:px-16 2xl:px-20">
-          <div className="grid gap-4 sm:grid-cols-3">
-            <div className="rounded-[24px] bg-[#F8F9FA] p-7 sm:p-8">
-              <p className="text-4xl font-bold tracking-[-0.06em] sm:text-5xl">
-                50<span className="text-[#50DC7D]">+</span>
-              </p>
-              <p className="mt-3 text-sm font-semibold">Clients served</p>
-              <p className="mt-2 text-xs leading-6 text-neutral-500">
-                Across web development, social media and graphic design.
-              </p>
-            </div>
+  <div className="mx-auto max-w-[1600px] px-4 sm:px-7 lg:px-12 xl:px-16 2xl:px-20">
+    <div className="grid gap-4 sm:grid-cols-3">
+      <div className="rounded-[24px] bg-[#F8F9FA] p-7 sm:p-8">
+        <p className="text-4xl font-bold tracking-[-0.06em] sm:text-5xl">
+          01
+        </p>
+        <p className="mt-3 text-sm font-semibold">
+          Idea to concept
+        </p>
+        <p className="mt-2 text-xs leading-6 text-neutral-500">
+          Exploring possibilities and shaping early ideas into clear, purposeful product concepts.
+        </p>
+      </div>
 
-            <div className="rounded-[24px] bg-[#F8F9FA] p-7 sm:p-8">
-              <p className="text-4xl font-bold tracking-[-0.06em] sm:text-5xl">
-                04
-              </p>
-              <p className="mt-3 text-sm font-semibold">Cities reached</p>
-              <p className="mt-2 text-xs leading-6 text-neutral-500">
-                Working with businesses across Karnataka and Kerala.
-              </p>
-            </div>
+      <div className="rounded-[24px] bg-[#F8F9FA] p-7 sm:p-8">
+        <p className="text-4xl font-bold tracking-[-0.06em] sm:text-5xl">
+          360°
+        </p>
+        <p className="mt-3 text-sm font-semibold">
+          A considered design perspective
+        </p>
+        <p className="mt-2 text-xs leading-6 text-neutral-500">
+          Looking beyond appearance to consider usability, functionality, materials and the complete product experience.
+        </p>
+      </div>
 
-            <div className="rounded-[24px] bg-[#101211] p-7 text-white sm:p-8">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#50DC7D] text-[#101211]">
-                <Sparkles size={19} />
-              </div>
-              <p className="mt-5 text-lg font-bold tracking-tight">
-                Ideas into outcomes.
-              </p>
-              <p className="mt-2 text-xs leading-6 text-neutral-400">
-                Creative thinking and practical execution, working together
-                to make things happen.
-              </p>
-            </div>
-          </div>
+      <div className="rounded-[24px] bg-[#101211] p-7 text-white sm:p-8">
+        <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#50DC7D] text-[#101211]">
+          <DraftingCompass size={19} />
         </div>
-      </section>
-
+        <p className="mt-5 text-lg font-bold tracking-tight">
+          Designing what comes next.
+        </p>
+        <p className="mt-2 text-xs leading-6 text-neutral-400">
+          Exploring new possibilities in everyday products through curiosity, thoughtful design and purposeful innovation.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+      
       {/* OUR TEAM */}
       <section className="bg-[#F8F9FA] py-20 sm:py-24 lg:py-28">
         <div className="mx-auto max-w-[1600px] px-4 sm:px-7 lg:px-12 xl:px-16 2xl:px-20">
@@ -656,13 +637,10 @@ const About = () => {
                 modelling and development.
               </p>
 
-              <div className="mt-7 inline-flex items-center gap-2 rounded-full border border-[#50DC7D]/50 bg-[#50DC7D]/10 px-4 py-2 font-mono text-[9px] uppercase tracking-[0.15em] text-neutral-700">
-                <Sparkles size={13} />
-                New creative directions
-              </div>
+             
             </div>
 
-            <div className="grid gap-3">
+           <div className="grid gap-3">
               {upcomingServices.map((service) => {
                 const Icon = service.icon;
 
@@ -700,7 +678,7 @@ const About = () => {
                   </div>
                 );
               })}
-            </div>
+            </div> 
           </div>
         </div>
       </section>
@@ -729,49 +707,7 @@ const About = () => {
             </p>
           </div>
 
-          <div className="grid gap-5 md:grid-cols-2">
-            {partners.map((partner) => (
-              <a
-                key={partner.name}
-                href={partner.instagram}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={`Visit ${partner.name} on Instagram`}
-                className="group flex flex-col gap-6 rounded-[26px] border border-neutral-200 bg-[#F8F9FA] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#50DC7D] hover:shadow-[0_15px_40px_rgba(16,18,17,0.06)] sm:flex-row sm:items-center sm:p-8"
-              >
-                <div className="flex h-28 w-28 shrink-0 items-center justify-center overflow-hidden rounded-[22px] border border-neutral-200 bg-white p-4">
-                  <img
-                    src={partner.logo}
-                    alt={`${partner.name} logo`}
-                    loading="lazy"
-                    className="max-h-full max-w-full object-contain"
-                  />
-                </div>
-
-                <div className="min-w-0 flex-1">
-                  <span className="font-mono text-[9px] uppercase tracking-[0.16em] text-[#209D48]">
-                    {partner.role}
-                  </span>
-
-                  <h3 className="mt-2 text-xl font-bold tracking-[-0.04em] sm:text-2xl">
-                    {partner.name}
-                  </h3>
-
-                  <p className="mt-3 text-sm leading-6 text-neutral-500">
-                    {partner.description}
-                  </p>
-
-                  <div className="mt-5 inline-flex items-center gap-2 text-xs font-semibold">
-                    View Instagram
-                    <ArrowUpRight
-                      size={15}
-                      className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-                    />
-                  </div>
-                </div>
-              </a>
-            ))}
-          </div>
+         
 
           <div className="mt-6 rounded-[22px] bg-[#101211] p-6 text-white sm:flex sm:items-center sm:justify-between sm:p-8">
             <div>
@@ -794,58 +730,7 @@ const About = () => {
         </div>
       </section>
 
-      {/* LOCATIONS */}
-      <section className="bg-[#F8F9FA] py-20 sm:py-24">
-        <div className="mx-auto max-w-[1600px] px-4 sm:px-7 lg:px-12 xl:px-16 2xl:px-20">
-          <div className="grid gap-10 lg:grid-cols-[.8fr_1.2fr] lg:items-center lg:gap-16">
-
-            <div>
-              <div className="mb-5 flex items-center gap-2 font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-neutral-400">
-                <span className="h-1.5 w-1.5 rounded-full bg-[#50DC7D]" />
-                06 / Where we've worked
-              </div>
-
-              <h2 className="text-4xl font-bold leading-[1.05] tracking-[-0.065em] sm:text-5xl lg:text-6xl">
-                Local roots.
-                <span className="block text-neutral-400">Wider reach.</span>
-              </h2>
-
-              <p className="mt-6 max-w-md text-sm leading-7 text-neutral-500">
-                Our work has connected us with businesses and people across
-                different cities, industries and creative communities.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-              {locations.map((location, index) => (
-                <div
-                  key={location}
-                  className="group flex min-h-[105px] items-center justify-between rounded-[20px] border border-neutral-200 bg-white p-5 transition-all duration-300 hover:border-[#50DC7D] hover:shadow-[0_10px_30px_rgba(16,18,17,0.04)]"
-                >
-                  <div className="flex items-center gap-4">
-                    <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#F1F3F2] transition-colors group-hover:bg-[#50DC7D]">
-                      <MapPin size={18} />
-                    </div>
-                    <div>
-                      <p className="text-base font-bold tracking-tight">
-                        {location}
-                      </p>
-                      <p className="mt-1 font-mono text-[9px] uppercase tracking-wider text-neutral-400">
-                        Location 0{index + 1}
-                      </p>
-                    </div>
-                  </div>
-
-                  <ArrowUpRight
-                    size={17}
-                    className="text-neutral-300 transition-colors group-hover:text-[#209D48]"
-                  />
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
+      
 
       {/* VALUES */}
       <section className="bg-white py-20 sm:py-24 lg:py-28">
@@ -855,7 +740,7 @@ const About = () => {
             <div>
               <div className="mb-5 flex items-center gap-2 font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-neutral-400">
                 <span className="h-1.5 w-1.5 rounded-full bg-[#50DC7D]" />
-                07 / Our principles
+                06 / Our principles
               </div>
 
               <h2 className="text-4xl font-bold leading-tight tracking-[-0.06em] sm:text-5xl lg:text-6xl">
@@ -923,7 +808,7 @@ const About = () => {
             <div>
               <div className="mb-5 flex items-center gap-2 font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-neutral-400">
                 <span className="h-1.5 w-1.5 rounded-full bg-[#50DC7D]" />
-                08 / How we work
+                07 / How we work
               </div>
 
               <h2 className="text-4xl font-bold leading-[1.04] tracking-[-0.06em] sm:text-5xl lg:text-6xl">

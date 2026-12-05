@@ -1,1 +1,1 @@
-Website of Coders Club
+Haris Design Studio

@@ -11,8 +11,7 @@ import {
 const navLinks = [
   { name: "Home", path: "/" },
   { name: "About", path: "/about" },
-  { name: "Projects", path: "/projects" },
-  { name: "Clients", path: "/clients" },
+  { name: "Case Studies", path: "/case-studies" },
   { name: "Contact", path: "/contact" },
 ];
 
@@ -74,57 +73,63 @@ const Navbar = () => {
           -webkit-font-smoothing: antialiased;
         }
         .h2c-nav-display {
-          font-family: "Sora", sans-serif;, Inter, ui-sans-serif, system-ui, sans-serif;
+          font-family: "Sora", Inter, ui-sans-serif, system-ui, sans-serif;
           letter-spacing: -.065em;
         }
         .h2c-nav-link {
           position: relative;
           display: inline-flex;
-          min-height: 42px;
+          min-height: 44px;
           align-items: center;
+          justify-content: center;
           gap: 8px;
-          padding: 0 13px;
-          color: rgba(16,18,17,.58);
-          font-size: 12px;
+          border: 1px solid transparent;
+          border-radius: 999px;
+          padding: 0 16px;
+          color: rgba(16,18,17,.82);
+          font-size: 14px;
           font-weight: 650;
-          transition: color .2s ease;
+          letter-spacing: -.01em;
+          transition: color .2s ease, background .2s ease, border-color .2s ease, transform .2s ease;
         }
         .h2c-nav-link::after {
-          position: absolute;
-          right: 13px;
-          bottom: 3px;
-          left: 13px;
-          height: 2px;
-          background: var(--nav-accent);
-          content: "";
-          transform: scaleX(0);
-          transform-origin: left;
-          transition: transform .25s ease;
+          display: none;
         }
-        .h2c-nav-link:hover,
-        .h2c-nav-link[aria-current="page"] {
+        .h2c-nav-link:hover {
           color: var(--nav-ink);
+          background: rgba(80,220,125,.14);
+          border-color: rgba(80,220,125,.28);
+          transform: translateY(-1px);
         }
-        .h2c-nav-link:hover::after,
+        .h2c-nav-link[aria-current="page"] {
+          color: #101211;
+          background: #E9F9EE;
+          border-color: rgba(80,220,125,.42);
+          box-shadow: inset 0 0 0 1px rgba(80,220,125,.08);
+        }
         .h2c-nav-link[aria-current="page"]::after {
-          transform: scaleX(1);
+          display: none;
         }
         .h2c-nav-cta {
           display: inline-flex;
-          min-height: 46px;
+          min-height: 48px;
           align-items: center;
-          gap: 18px;
+          gap: 16px;
+          border: 1px solid rgba(16,18,17,.12);
           border-radius: 999px;
           background: var(--nav-ink);
-          padding: 5px 6px 5px 19px;
-          color: white;
-          font-size: 12px;
-          font-weight: 650;
-          transition: transform .25s ease, background .25s ease;
+          padding: 5px 6px 5px 21px;
+          color: #fff;
+          font-size: 14px;
+          font-weight: 700;
+          letter-spacing: -.01em;
+          box-shadow: 0 5px 14px rgba(16,18,17,.12);
+          transition: transform .25s ease, background .25s ease, box-shadow .25s ease;
         }
         .h2c-nav-cta:hover {
           transform: translateY(-2px);
           background: #252a27;
+          box-shadow: 0 9px 22px rgba(16,18,17,.17);
         }
         .h2c-nav-cta-icon {
           display: grid;
@@ -157,6 +162,14 @@ const Navbar = () => {
           transform: rotate(45deg);
           background: var(--nav-accent);
         }
+        @media (min-width: 1024px) {
+          .h2c-nav .h2c-nav-link {
+            font-size: 14px;
+          }
+          .h2c-nav .h2c-nav-cta {
+            font-size: 14px;
+          }
+        }
         @media (prefers-reduced-motion: reduce) {
           .h2c-nav *,
           .h2c-nav *::before,
@@ -186,17 +199,17 @@ const Navbar = () => {
             {/* Brand */}
             <Link
               to="/"
-              aria-label="#2Code Studio home"
+              aria-label="Haris Design Studio home"
               className="group flex shrink-0 items-center gap-3"
             >
               
 
               <span className="flex min-w-0 flex-col">
                 <span className="h2c-nav-display whitespace-nowrap text-[21px] font-bold leading-[.9] text-[#101211] sm:text-[24px]">
-                  #2Code<span className="text-[#50DC7D]"></span>
+                  Haris <span className="text-[#50DC7D]"></span>
                 </span>
                 <span className="mt-[6px] font-mono text-[8px] font-medium uppercase tracking-[.24em] text-neutral-500 sm:text-[9px]">
-                  Studio
+                  Design Studio
                 </span>
               </span>
             </Link>
@@ -278,7 +291,7 @@ const Navbar = () => {
             <div className="mb-3 flex items-center justify-between border-b border-neutral-200 pb-5">
               <div>
                 <p className="font-mono text-[9px] uppercase tracking-[.2em] text-neutral-400">
-                  #2Code Studio / Navigation
+                  Haris Design Studio / Navigation
                 </p>
                 <p className="h2c-nav-display mt-2 text-2xl font-bold tracking-tight text-[#101211]">
                   Where to next?
