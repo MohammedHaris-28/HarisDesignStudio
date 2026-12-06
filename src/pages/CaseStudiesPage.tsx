@@ -186,7 +186,7 @@ const Clients: React.FC = () => {
           background: var(--accent);
         }
 
-        /* Full-image case study cards */
+        /* Case study cards - Desktop */
 
         .h2c-clients .case-grid {
           display: grid;
@@ -281,6 +281,7 @@ const Clients: React.FC = () => {
           top: 20px;
           left: 22px;
           right: 22px;
+          z-index: 2;
           display: flex;
           align-items: center;
           justify-content: space-between;
@@ -295,7 +296,7 @@ const Clients: React.FC = () => {
           font: 10px "DM Mono", monospace;
           letter-spacing: .12em;
           text-transform: uppercase;
-          text-shadow: 0 1px 8px rgba(0,0,0,.25);
+          text-shadow: 0 1px 8px rgba(0,0,0,.35);
         }
 
         .h2c-clients .case-number:before {
@@ -313,7 +314,7 @@ const Clients: React.FC = () => {
           overflow: hidden;
           border: 1px solid rgba(255,255,255,.32);
           border-radius: 999px;
-          background: rgba(16,18,17,.25);
+          background: rgba(16,18,17,.35);
           color: white;
           font: 9px "DM Mono", monospace;
           letter-spacing: .08em;
@@ -329,6 +330,7 @@ const Clients: React.FC = () => {
           right: 0;
           bottom: 0;
           left: 0;
+          z-index: 2;
           padding: 30px 29px 26px;
         }
 
@@ -385,19 +387,21 @@ const Clients: React.FC = () => {
           }
         }
 
+        /* Mobile View - Clean Stacked Image + Copy Card */
         @media(max-width: 767px) {
           .h2c-clients .wrap {
-            width: min(100% - 36px, 1600px);
+            width: min(100% - 32px, 1600px);
           }
 
           .h2c-clients .case-grid {
             display: flex;
+            align-items: stretch;
             gap: 14px;
             overflow-x: auto;
-            margin-inline: -18px;
-            padding: 4px 18px 16px;
+            margin-inline: -16px;
+            padding: 4px 16px 18px;
             scroll-snap-type: x mandatory;
-            scroll-padding-inline: 18px;
+            scroll-padding-inline: 16px;
             scrollbar-width: none;
             overscroll-behavior-x: contain;
             -webkit-overflow-scrolling: touch;
@@ -408,38 +412,102 @@ const Clients: React.FC = () => {
           }
 
           .h2c-clients .case-slide {
-            flex: 0 0 88%;
-            max-width: 88%;
+            display: flex;
+            flex: 0 0 86%;
+            max-width: 370px;
             scroll-snap-align: start;
           }
 
           .h2c-clients .case-card {
-            aspect-ratio: 1 / 1;
-            border-radius: 23px;
+            display: flex;
+            flex-direction: column;
+            aspect-ratio: auto;
+            height: 100%;
+            border-radius: 24px;
+            background: #141815;
+            box-shadow: 0 12px 32px rgba(16,18,17,.1);
           }
 
-          .h2c-clients .case-copy {
-            padding: 23px 21px 20px;
+          .h2c-clients .case-image {
+            position: relative;
+            inset: auto;
+            z-index: 1;
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            flex-shrink: 0;
           }
 
-          .h2c-clients .case-title {
-            font-size: clamp(25px, 7vw, 32px);
+          .h2c-clients .case-image img {
+            object-position: center center;
           }
 
-          .h2c-clients .case-description {
-            font-size: 11px;
-            line-height: 1.7;
+          .h2c-clients .case-overlay {
+            display: none;
           }
 
           .h2c-clients .case-topline {
-            top: 16px;
-            left: 16px;
-            right: 16px;
+            top: 14px;
+            left: 14px;
+            right: 14px;
+          }
+
+          .h2c-clients .case-number {
+            padding: 6px 10px;
+            border-radius: 999px;
+            background: rgba(16,18,17,.45);
+            backdrop-filter: blur(8px);
+            font-size: 9px;
           }
 
           .h2c-clients .case-category {
-            max-width: 62%;
+            max-width: 55%;
+            padding: 6px 10px;
+            background: rgba(16,18,17,.45);
             font-size: 8px;
+          }
+
+          .h2c-clients .case-copy {
+            position: relative;
+            right: auto;
+            bottom: auto;
+            left: auto;
+            display: flex;
+            flex: 1;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 20px 20px 20px;
+            background: #141815;
+          }
+
+          .h2c-clients .case-title {
+            font-size: 22px;
+            line-height: 1.15;
+            letter-spacing: -.04em;
+            text-shadow: none;
+          }
+
+          .h2c-clients .case-description {
+            margin-top: 8px;
+            color: rgba(255,255,255,.72);
+            font-size: 12px;
+            line-height: 1.6;
+            text-shadow: none;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+          }
+
+          .h2c-clients .case-link {
+            margin-top: 18px;
+            padding-top: 14px;
+            border-top: 1px solid rgba(255,255,255,.14);
+            font-size: 12px;
+          }
+
+          .h2c-clients .case-link-icon {
+            width: 34px;
+            height: 34px;
           }
         }
 
@@ -645,6 +713,9 @@ const Clients: React.FC = () => {
                     className="case-card group"
                     aria-label={`View ${study.name} case study`}
                   >
+                    {/* Top information */}
+                    
+
                     {/* Full image */}
                     <div className="case-image">
                       {image ? (
@@ -663,25 +734,18 @@ const Clients: React.FC = () => {
                       )}
                     </div>
 
-                    {/* Text contrast gradient */}
+                    {/* Text contrast gradient (Desktop) */}
                     <div className="case-overlay" />
 
-                    {/* Top information */}
-                    <div className="case-topline">
-                      <span className="case-number">
-                        {study.number} / Haris Design Studio
-                      </span>
-
-                      <span className="case-category">{study.category}</span>
-                    </div>
-
-                    {/* Overlay content */}
+                    {/* Card content */}
                     <div className="case-copy">
-                      <h3 className="case-title">{study.cardTitle}</h3>
+                      <div>
+                        <h3 className="case-title">{study.cardTitle}</h3>
 
-                      <p className="case-description">
-                        {study.shortDescription}
-                      </p>
+                        <p className="case-description">
+                          {study.shortDescription}
+                        </p>
+                      </div>
 
                       <div className="case-link">
                         <span>View case study</span>
